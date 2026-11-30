@@ -294,6 +294,8 @@ ol.steps li span { color: var(--body); }
 .signup input::placeholder { color: var(--muted); }
 .signup input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .signup-note { margin-top: 10px; font-size: .85rem; color: var(--silver); min-height: 1.4em; }
+.signup-note.is-ok { color: var(--blue-glow); }
+.signup-note.is-error { color: #ffb4b4; }
 @media (max-width: 560px) { .signup { grid-template-columns: 1fr; } }
 
 /* Price tag */

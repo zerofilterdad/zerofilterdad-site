@@ -86,10 +86,7 @@
     });
   }
 
-  /* TODO: when a mailing list is connected (Beehiiv / Mailchimp / Formspree),
-     restore the email signup forms on the homepage and beginner guide,
-     and POST submissions to the list endpoint here.
-     Until then, those pages use Follow on Twitch / YouTube links instead. */
+  /* Homepage newsletter form: assets/js/newsletter.js posts to /api/subscribe. */
 
   /* ---- Twitch player: loads on click. "parent" must be the site's hostname. ---- */
   var btn = document.getElementById('load-player');
