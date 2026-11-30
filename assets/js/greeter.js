@@ -146,12 +146,14 @@
     opts = opts || {};
     clearInterval(typeTimer);
     live.textContent = msg;               // screen readers get the full line at once (polite)
-    if (reduce || opts.instant) { text.textContent = msg; text.classList.remove('typing'); return; }
+    if (reduce || opts.instant) { text.style.minHeight = ''; text.textContent = msg; text.classList.remove('typing'); return; }
+    text.style.minHeight = '';            // reserve the finished line's height so typing never pushes the page down (CLS)
+    text.textContent = msg; text.style.minHeight = text.offsetHeight + 'px';
     text.textContent = ''; text.classList.add('typing');
     var i = 0;
     typeTimer = setInterval(function () {
       i++; text.textContent = msg.slice(0, i);
-      if (i >= msg.length) { clearInterval(typeTimer); text.classList.remove('typing'); }
+      if (i >= msg.length) { clearInterval(typeTimer); text.classList.remove('typing'); text.style.minHeight = ''; }
     }, 26);
   }
   var glowTimer = null;
