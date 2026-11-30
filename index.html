@@ -27,13 +27,14 @@
 <meta name="twitter:image" content="https://zerofilterdad.com/assets/img/og-image.jpg">
 <link rel="preload" href="assets/fonts/RussoOne-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=5">
+<link rel="stylesheet" href="assets/css/style.css?v=6">
 <link rel="stylesheet" href="assets/css/projects.css?v=1">
 <link rel="stylesheet" href="assets/css/home-extras.css?v=2">
 <link rel="stylesheet" href="assets/css/merch-grid.css?v=1">
 <link rel="stylesheet" href="assets/css/donate.css?v=1">
 <script>document.documentElement.className = document.documentElement.className.replace('no-js','js');</script>
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/newsletter.js" defer></script>
 <script src="assets/js/booking.js?v=2" defer></script>
 <script src="assets/js/live-status.js" defer></script>
 <script src="assets/js/greeter.js?v=6" defer></script>
@@ -504,7 +505,17 @@
     <div class="card accent center" style="padding:44px 24px">
       <p class="eyebrow">Stay in the loop</p>
       <h2 id="news-h" class="chrome">Get the drop first</h2>
-      <p class="lead" style="margin:14px auto 0">Guides and updates land on the streams first. Follow on Twitch or YouTube so you don&rsquo;t miss them.</p>
+      <p class="lead" style="margin:14px auto 0">Sign up for occasional updates when new guides or info drop. We aren&rsquo;t sending emails yet &mdash; this just saves your address for later. No spam. Read the <a href="/privacy">privacy policy</a>. You can also follow on Twitch or YouTube so you don&rsquo;t miss the streams.</p>
+      <form id="news-form" action="/api/subscribe" method="post" style="max-width:520px;margin:24px auto 0" novalidate>
+        <label class="sr-only" for="news-website">Leave this field empty</label>
+        <input id="news-website" class="sr-only" type="text" name="website" value="" tabindex="-1" autocomplete="off">
+        <div class="signup">
+          <label class="sr-only" for="news-email">Email address</label>
+          <input id="news-email" type="email" name="email" placeholder="you@email.com" autocomplete="email" required>
+          <button class="cta primary" type="submit">Sign me up</button>
+        </div>
+        <p class="signup-note" id="news-note" aria-live="polite"></p>
+      </form>
       <div class="cta-row" style="margin-top:22px">
         <a class="cta primary" href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer">Follow on Twitch<span class="sr-only"> (opens in a new tab)</span></a>
         <a class="cta" href="https://www.youtube.com/@ZeroFilterDad" target="_blank" rel="noopener noreferrer">Follow on YouTube<span class="sr-only"> (opens in a new tab)</span></a>
