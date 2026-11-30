@@ -58,11 +58,13 @@ html { background: var(--bg); scroll-behavior: smooth; -webkit-text-size-adjust:
 body {
   min-height: 100vh; min-height: 100dvh;
   color: var(--body); font-family: var(--font-body); font-size: 1rem; line-height: 1.65;
+  /* Same look as the old CSS gradients (blue glow, fine scan lines, metal fade),
+     drawn from three tiny PNGs. Painting full-page CSS gradients on a tall body
+     cost about 2 s of raster time on mobile; bitmaps scale for almost nothing. */
   background:
-    radial-gradient(90% 40% at 50% 0%, rgba(0, 168, 255, .16), transparent 70%),
-    repeating-linear-gradient(0deg, rgba(255, 255, 255, .022) 0 1px, transparent 1px 3px),
-    repeating-linear-gradient(0deg, rgba(0, 0, 0, .25) 0 2px, transparent 2px 7px),
-    linear-gradient(180deg, var(--metal), var(--bg) 60%);
+    url("data:image/png;base64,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") 50% 0 / 180% 40% no-repeat,
+    url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAVCAYAAABhe09AAAAAOklEQVR42mMUFRV1YUACjAwMDA4M+ADj////2RhIAhhaWBgZGa2QBZhoYQumCnTPsYiKirJQ2xYMAADP6hClUHFd3QAAAABJRU5ErkJggg==") repeat,
+    url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAACACAIAAABFm5SjAAAAWklEQVR42nWQMQ7AMAgDLd5Qden/33ldEhUae2AIh+EUXfdTklZRoPbWYJJKqEjMcubs2s+/PzjmxuZfzno0f4JfzxD8eg7jN3d4v3OG4/7hQf5bgp/nwWP6v/LFMxLN4V+HAAAAAElFTkSuQmCC") 0 0 / 100% 60% no-repeat;
   background-color: var(--bg);
 }
 img, svg { max-width: 100%; height: auto; }
@@ -460,7 +462,7 @@ ol.steps li span { color: var(--body); }
   background: radial-gradient(75% 60% at 50% 38%, rgba(0, 168, 255, .45), transparent 75%), var(--panel); }   /* real photo with transparent background: blue glow behind him */
 @media (max-width: 640px) { .about-card { grid-template-columns: 1fr; padding: 24px; gap: 18px; justify-items: start; } .about-avatar { width: 150px; } }
 
-/* Real photos of Brook (transparent cutouts): shared frame with a blue glow behind him */
+/* Real owner photos (transparent cutouts): shared frame with a blue glow behind them */
 .bio-photo { display: block; width: 200px; height: auto; aspect-ratio: 540 / 760; object-fit: cover; object-position: top; border-radius: var(--radius); border: 1px solid var(--line-blue); box-shadow: 0 0 22px rgba(0, 168, 255, .25);
   background: radial-gradient(75% 60% at 50% 38%, rgba(0, 168, 255, .45), transparent 75%), var(--panel); }
 .bio-photo.round { width: 190px; aspect-ratio: 1; border-radius: 50%; object-position: 50% 28%; border-color: var(--blue-glow); box-shadow: 0 0 0 4px rgba(0, 168, 255, .12), 0 0 26px rgba(0, 168, 255, .4); }

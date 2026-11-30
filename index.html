@@ -6,7 +6,6 @@
 <title>ZeroFilterDad | Streaming Guides &amp; Creator Automation</title>
 <meta name="description" content="I built this to help, not to hype. If what I make helps you, great. If not, that's fine too. Live gaming, streaming guides, automation help and merch from ZeroFilterDad.">
 <meta name="theme-color" content="#050608">
-<!-- Canonical URL is the apex: https://zerofilterdad.com/ (no www). -->
 <link rel="canonical" href="https://zerofilterdad.com/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
@@ -28,16 +27,16 @@
 <meta name="twitter:image" content="https://zerofilterdad.com/assets/img/og-image.jpg">
 <link rel="preload" href="assets/fonts/RussoOne-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=4">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
 <link rel="stylesheet" href="assets/css/projects.css?v=1">
 <link rel="stylesheet" href="assets/css/home-extras.css?v=2">
 <link rel="stylesheet" href="assets/css/merch-grid.css?v=1">
 <link rel="stylesheet" href="assets/css/donate.css?v=1">
 <script>document.documentElement.className = document.documentElement.className.replace('no-js','js');</script>
 <script src="assets/js/main.js" defer></script>
-<script src="assets/js/booking.js?v=1" defer></script>
+<script src="assets/js/booking.js?v=2" defer></script>
 <script src="assets/js/live-status.js" defer></script>
-<script src="assets/js/greeter.js?v=5" defer></script>
+<script src="assets/js/greeter.js?v=6" defer></script>
 <script src="assets/js/home-extras.js?v=1" defer></script>
 <script src="assets/js/merch-grid.js?v=1" defer></script>
 <script src="assets/js/donate.js?v=2" defer></script>
@@ -73,7 +72,42 @@
         "https://x.com/Zerofilterdad",
         "https://www.instagram.com/zerofilterdadd/",
         "https://kick.com/zerofilterdad",
-        "https://discord.gg/AvTQnnGdca"
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://zerofilterdad.com/#profilepage",
+      "url": "https://zerofilterdad.com/",
+      "name": "ZeroFilterDad",
+      "isPartOf": {
+        "@id": "https://zerofilterdad.com/#website"
+      },
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "https://zerofilterdad.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://zerofilterdad.com/#person",
+      "name": "ZeroFilterDad",
+      "alternateName": "Zero Filter Dad",
+      "url": "https://zerofilterdad.com",
+      "image": "https://zerofilterdad.com/assets/img/logo.png",
+      "description": "Dad. Driver. Gamer. Zero filter. Live streams, honest guides, and creator automation.",
+      "sameAs": [
+        "https://www.twitch.tv/zerofilterdad",
+        "https://www.youtube.com/@ZeroFilterDad",
+        "https://www.tiktok.com/@zerofilterdad",
+        "https://x.com/Zerofilterdad",
+        "https://www.instagram.com/zerofilterdadd/",
+        "https://kick.com/zerofilterdad",
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/"
       ]
     }
   ]
@@ -110,7 +144,6 @@
     </div>
     <div class="hero-art-wrap">
 <div class="greeter" id="greeter" data-audio="1">
-  <!-- TODO COPY: welcome line + answers are placeholder copy in Mini Zero's voice. Edit in index.html (welcome) and assets/js/greeter.js (answers). -->
   <div class="mz-bubble" id="mz-bubble" role="region" aria-label="Mini Zero, your site guide">
     <div class="mz-bar">
       <span class="mz-name">Mini Zero</span>
@@ -139,7 +172,7 @@
     <p class="mz-tap" aria-hidden="true"><span class="mz-tap-word">TAP ME</span><span class="mz-tap-arrow"></span></p>
     <span class="mz-hint" id="mz-hint" hidden>Ask me</span>
     <button class="mz-char" id="mz-char" type="button" aria-expanded="true" aria-controls="mz-bubble" aria-label="Ask Mini Zero">
-      <img src="assets/img/mini-zero.webp" width="505" height="898" alt="Mini Zero, the ZeroFilterDad mascot: a bearded gnome in a black ZFD cap and glasses, arms crossed" decoding="async">
+      <img src="assets/img/mini-zero.webp" width="505" height="898" fetchpriority="high" alt="Mini Zero, the ZeroFilterDad mascot: a bearded gnome in a black ZFD cap and glasses, arms crossed" decoding="async">
       <video class="mz-vid" id="mz-vid" width="294" height="540" poster="assets/img/mini-zero.webp" autoplay muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" hidden></video>
     </button>
   </div>
@@ -149,11 +182,6 @@
   </div>
 </div>
 
-<!-- DONATE SECTION. The $3,000 goal was set by Brook. "raised" is hand-entered, not a live tracker.
-     Update it in the DONATE config at the top of assets/js/donate.js. Do not enter a number that has not been confirmed.
-     Confirmed 2026-10-31: $195 raised, from the public campaign page
-     https://communityfundraising.woundedwarriorproject.org/campaigns/zerofilterdad-gives-back
-     (participant 28934, sumDonations). -->
 <section id="donate" class="donate" aria-labelledby="donate-h">
   <div class="wrap">
     <div class="donate-card">
@@ -317,7 +345,6 @@
         <a class="cta" href="https://www.tiktok.com/@zerofilterdad" target="_blank" rel="noopener noreferrer">TikTok LIVE<span class="sr-only"> (opens in a new tab)</span></a>
         <a class="cta" href="/streaming">Full schedule</a>
       </div>
-      <!-- TODO: latest clips/VODs row goes here (YouTube/Twitch embeds) once there are clips to show. -->
     </div>
     <div id="schedule">
       <h3 style="margin-bottom:14px">Stream schedule <span class="pill">CT</span></h3>
@@ -336,7 +363,6 @@
       <p class="eyebrow">Free guide</p>
       <h2 id="guide-h" class="chrome">10 things I wish I knew before streaming</h2>
       <p class="lead" style="margin-top:14px">The free beginner guide, without the filler. It isn&rsquo;t published yet. Follow on Twitch or YouTube and I&rsquo;ll share it there when it&rsquo;s ready.</p>
-      <!-- TODO: connect real email capture (Beehiiv / Mailchimp / Formspree) and restore a signup form here once a mailing list is ready. -->
       <div class="cta-row" style="margin-top:22px">
         <a class="cta primary" href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer">Follow on Twitch<span class="sr-only"> (opens in a new tab)</span></a>
         <a class="cta" href="https://www.youtube.com/@ZeroFilterDad" target="_blank" rel="noopener noreferrer">Follow on YouTube<span class="sr-only"> (opens in a new tab)</span></a>
@@ -348,7 +374,6 @@
       <p>The full step-by-step version: gear order, OBS, growth, and the money side.</p>
       <p class="price"><small>Price: TBD</small></p>
       <a class="cta small" href="/beginner-guide">See what&rsquo;s inside</a>
-      <!-- TODO: price + cover art for the paid guide. Use one cover template across all guides. -->
     </div>
   </div>
 </section>
@@ -392,7 +417,6 @@
       <p class="eyebrow">ZeroFilterDad Gives Back</p>
       <h2 id="h-wwp" class="chrome">Streaming to benefit Wounded Warrior Project</h2>
       <p style="margin-top:14px;max-width:62ch">Thank you for showing up for Wounded Warrior Project. You can still give directly through the campaign page.</p>
-      <!-- TODO: WWP copy rules (Brook's notes): say "benefiting Wounded Warrior Project"; never show a dollar amount, percentage or share of sales; no merch tie-in; no WWP logo until WWP approves. -->
       <div class="cta-row">
         <a class="cta primary" href="https://communityfundraising.woundedwarriorproject.org/campaigns/zerofilterdad-gives-back" target="_blank" rel="noopener noreferrer">Donate directly on WWP<span class="sr-only"> (opens in a new tab)</span></a>
       </div>
@@ -404,7 +428,6 @@
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">Official shop</p><h2 id="merch-h" class="chrome">Merch</h2><p>ZFD gear from the official shop on Fourthwall.</p></div>
     <div class="grid c4 fw-grid" data-live-products>
-      <!-- Live products load here from /api/products (Cloudflare Pages Function), same grid as merch.html. -->
     </div>
     <div class="trust" role="list">
       <div role="listitem"><b>Official</b> shop on Fourthwall</div>
@@ -429,7 +452,6 @@
   </div>
 </section>
 
-<!-- TODO: Brook reads each testimonial that arrives by email (submitted through Web3Forms, see assets/js/home-extras.js) and decides what, if anything, goes on the site. Nothing is published automatically. -->
 <section id="testimonials" aria-labelledby="testi-h">
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">Kind words</p><h2 id="testi-h" class="chrome">Tell me how it went</h2>
@@ -483,7 +505,6 @@
       <p class="eyebrow">Stay in the loop</p>
       <h2 id="news-h" class="chrome">Get the drop first</h2>
       <p class="lead" style="margin:14px auto 0">Guides and updates land on the streams first. Follow on Twitch or YouTube so you don&rsquo;t miss them.</p>
-      <!-- TODO: connect real email capture (Beehiiv / Mailchimp / Formspree) and restore a signup form here once a mailing list is ready. -->
       <div class="cta-row" style="margin-top:22px">
         <a class="cta primary" href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer">Follow on Twitch<span class="sr-only"> (opens in a new tab)</span></a>
         <a class="cta" href="https://www.youtube.com/@ZeroFilterDad" target="_blank" rel="noopener noreferrer">Follow on YouTube<span class="sr-only"> (opens in a new tab)</span></a>
@@ -503,7 +524,6 @@
       <div><h2>Explore</h2><ul><li><a href="/">Home</a></li><li><a href="/streaming">Stream</a></li><li><a href="/beginner-guide">Guides</a></li><li><a href="/automation-guides">Automation</a></li><li><a href="/projects">Projects</a></li><li><a href="/consulting">Work With Me</a></li><li><a href="/merch">Merch</a></li><li><a href="/#give-back">Give Back</a></li></ul></div>
       <div><h2>Follow</h2><ul><li><a href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer">Twitch<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.tiktok.com/@zerofilterdad" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.youtube.com/@ZeroFilterDad" target="_blank" rel="noopener noreferrer">YouTube<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://x.com/Zerofilterdad" target="_blank" rel="noopener noreferrer">X<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://kick.com/zerofilterdad" target="_blank" rel="noopener noreferrer">Kick<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.instagram.com/zerofilterdadd/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Discord<span class="sr-only"> (opens in a new tab)</span></a></li></ul></div>
     </div>
-    <!-- TODO: footer legal line. Entity name (e.g. "Zero Filter Studios LLC") only once the LLC actually exists. Add privacy/terms pages if you collect emails or sell guides here. -->
     <div class="foot-legal"><span>&copy; 2026 ZeroFilterDad</span><span><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Dad. Driver. Gamer. Zero filter.</span></div>
   </div>
 </footer>

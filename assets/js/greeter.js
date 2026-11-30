@@ -6,7 +6,7 @@
      Mute toggle persists in localStorage. Respects prefers-reduced-motion (static, no typing, no float).
    - Hover / first touch tap / keyboard focus: cap-tip + "Hey, how you doin'?" (throttled 10 s). Click / Enter: a random clean joke, no repeat until all nine are used.
    - Animated loop (WebM alpha, animated WebP on Safari) loads after page load; reduced motion keeps the still.
-   TODO COPY: every line in LINES below is placeholder copy in Mini Zero's voice; Brook edits text here. */
+   TODO COPY: every line in LINES below is placeholder copy in Mini Zero's voice; the owner edits text here. */
 (function () {
   'use strict';
   var g = document.getElementById('greeter');
@@ -146,12 +146,14 @@
     opts = opts || {};
     clearInterval(typeTimer);
     live.textContent = msg;               // screen readers get the full line at once (polite)
-    if (reduce || opts.instant) { text.textContent = msg; text.classList.remove('typing'); return; }
+    if (reduce || opts.instant) { text.style.minHeight = ''; text.textContent = msg; text.classList.remove('typing'); return; }
+    text.style.minHeight = '';            // reserve the finished line's height so typing never pushes the page down (CLS)
+    text.textContent = msg; text.style.minHeight = text.offsetHeight + 'px';
     text.textContent = ''; text.classList.add('typing');
     var i = 0;
     typeTimer = setInterval(function () {
       i++; text.textContent = msg.slice(0, i);
-      if (i >= msg.length) { clearInterval(typeTimer); text.classList.remove('typing'); }
+      if (i >= msg.length) { clearInterval(typeTimer); text.classList.remove('typing'); text.style.minHeight = ''; }
     }, 26);
   }
   var glowTimer = null;
