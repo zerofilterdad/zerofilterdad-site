@@ -45,7 +45,7 @@ Pages Function `functions/api/products.js` (merch grid) still needs the env var 
 
 ## Donate section (homepage)
 The "Support the Wounded Warrior Project" section sits right after the hero (`#donate` in `index.html`), with a small sticky "Donate" pill that links to it. Code: `assets/css/donate.css`, `assets/js/donate.js`.
-- **The goal is $3,000** (set by Brook); change `DONATE.goal` if it moves.
+- **The goal is $3,000** (set by the owner); change `DONATE.goal` if it moves.
 - **The raised amount is NOT connected to a live tracker and must be updated by hand.** Edit `DONATE.goal` and `DONATE.raised` at the top of `assets/js/donate.js` (the only place the numbers live). Never enter a number that has not been confirmed. As of 2026-10-31 the confirmed total is **$195**, read from the public campaign page (DonorDrive participant 28934, `sumDonations`).
 - The main button goes to the WWP campaign page. The sticky Donate pill hides after Oct 31, 2026. The Oct 30 charity-stream banner and the "join the stream" line have been removed.
 - Arrows flash with CSS only and stop under `prefers-reduced-motion`.

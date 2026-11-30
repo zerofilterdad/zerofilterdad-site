@@ -1,5 +1,5 @@
 /* Homepage extras: testimonial form. POSTs straight to Web3Forms (https://api.web3forms.com/submit),
-   which emails the message to Brook. Nothing is published automatically. */
+   which emails the message to the owner. Nothing is published automatically. */
 (function () {
   "use strict";
   var form = document.getElementById("tform");

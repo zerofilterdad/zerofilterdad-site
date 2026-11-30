@@ -6,7 +6,7 @@
      Mute toggle persists in localStorage. Respects prefers-reduced-motion (static, no typing, no float).
    - Hover / first touch tap / keyboard focus: cap-tip + "Hey, how you doin'?" (throttled 10 s). Click / Enter: a random clean joke, no repeat until all nine are used.
    - Animated loop (WebM alpha, animated WebP on Safari) loads after page load; reduced motion keeps the still.
-   TODO COPY: every line in LINES below is placeholder copy in Mini Zero's voice; Brook edits text here. */
+   TODO COPY: every line in LINES below is placeholder copy in Mini Zero's voice; the owner edits text here. */
 (function () {
   'use strict';
   var g = document.getElementById('greeter');

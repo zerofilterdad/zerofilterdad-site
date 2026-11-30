@@ -31,7 +31,7 @@
   }
 
   /* ---- Email: assembled at runtime so the address isn't in the HTML for scrapers.
-     Contact address is hello@zerofilterdad.com (Brook's decision).
+     Contact address is hello@zerofilterdad.com (owner's decision).
      TODO: make sure Cloudflare Email Routing (or a mailbox) exists for it before launch. ---- */
   document.querySelectorAll('a[data-u][data-d]').forEach(function (a) {
     var addr = a.getAttribute('data-u') + '@' + a.getAttribute('data-d');
