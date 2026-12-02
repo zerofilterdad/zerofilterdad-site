@@ -37,7 +37,7 @@
   var DEST = {
     streaming: { href: '#latest', label: 'Go to the latest streams', audio: 'streaming', text: "Streams? Right over here. Watch live on Twitch or TikTok." },
     schedule:  { href: '/streaming', label: 'See the full schedule', audio: '', text: "Live Fri 8 PM, Sat 9 AM and 7 PM, Sun 9 AM and 7 PM, all CT. Some Sundays are a pop-up stream with no set time." },
-    community: { href: '#community', label: 'Join the Discord', audio: '', text: "Pull up a chair. Good games, real talk, zero filter. The Discord is right here." },
+    community: { href: '#community', label: 'Join the Discord', audio: '', text: "Pull up a chair. The Discord's right here." },
     beginner:  { href: '#resources', label: 'See creator resources', audio: 'beginner', text: "New to streaming? Start right here with the beginner guide." },
     automation:{ href: '#resources', label: 'See creator resources', audio: 'automation', text: "Automation. Work smarter, not harder. Look right here." },
     consulting:{ href: '/consulting', label: 'Work with me', audio: 'consulting', text: "Need a hand? Book a call, contact for pricing." },
