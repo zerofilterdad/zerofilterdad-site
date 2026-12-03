@@ -1,0 +1,85 @@
+/* ZeroFilterDad 2026 redesign: shared shell (tokens, header, footer, buttons).
+   Loaded on every page. On older pages it sits on top of style.css. */
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 800;font-display:swap;src:url("../fonts/Inter-var-latin.woff2") format("woff2")}
+:root{
+  --z-bg:#070b12;--z-bg2:#0a1220;--z-surface:#0e1726;--z-surface2:#111c2e;
+  --z-line:rgba(25,175,255,.20);--z-line-strong:rgba(25,175,255,.55);
+  --z-text:#edf3fa;--z-muted:#a7b6c7;--z-dim:#7f8ea1;
+  --z-blue:#19afff;--z-blue2:#45c4ff;--z-on-blue:#04121f;
+  --z-radius:12px;--z-radius-sm:10px;--z-wrap:1330px;
+  --z-shadow:0 10px 30px rgba(0,0,0,.45);
+  --z-glow:0 0 0 1px var(--z-line-strong),0 0 24px rgba(25,175,255,.28);
+  --z-font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body.z{margin:0;background:var(--z-bg);color:var(--z-text);font-family:var(--z-font);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body.z *,body.z *::before,body.z *::after{box-sizing:border-box}
+:where(body.z) img{max-width:100%;height:auto;display:block}
+body.z a{color:var(--z-blue2)}
+body.z a:hover{color:#8fdcff}
+body.z :focus-visible{outline:3px solid #8fdcff;outline-offset:3px;border-radius:6px}
+.z-wrap{width:min(100% - 40px,var(--z-wrap));margin-inline:auto}
+.z-icon{width:1.25em;height:1.25em;flex:none;display:inline-block;vertical-align:middle}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:#fff;color:#000;padding:10px 16px;border-radius:8px;font-weight:700}
+.skip-link:focus{top:12px}
+
+/* Buttons */
+.z-btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:44px;padding:.65em 1.2em;border-radius:10px;font:600 15px/1.2 var(--z-font);text-decoration:none;border:1px solid var(--z-line-strong);color:var(--z-text)!important;background:rgba(14,23,38,.75);cursor:pointer;transition:background .2s,box-shadow .2s,transform .2s;white-space:nowrap}
+.z-btn:hover{background:rgba(25,175,255,.12);box-shadow:var(--z-glow)}
+.z-btn.primary{background:linear-gradient(180deg,#2bbcff,#109fe8);color:var(--z-on-blue)!important;border-color:transparent;box-shadow:0 0 18px rgba(25,175,255,.35)}
+.z-btn.primary:hover{background:linear-gradient(180deg,#58cdff,#22b0f5);box-shadow:0 0 26px rgba(25,175,255,.55)}
+.z-btn.sm{min-height:38px;padding:.5em 1em;font-size:14px}
+
+/* Header */
+.zh{position:sticky;top:0;z-index:50;background:rgba(9,15,26,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(25,175,255,.12)}
+.zh-row{display:flex;align-items:center;gap:20px;min-height:62px}
+.zh-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--z-text)!important;font-weight:800;font-size:25px;letter-spacing:-.015em;margin-right:auto;padding-left:31px;gap:16px}
+.zh-brand img{width:44px;height:44px}
+.zh-brand picture{flex:none}
+.zh-nav ul{display:flex;gap:35px;list-style:none;margin:0;padding:0}
+.zh-nav a{display:block;padding:10px 4px;border-radius:8px;color:var(--z-text)!important;text-decoration:none;font-weight:500;font-size:17.5px}
+.zh-nav a:hover,.zh-nav a[aria-current="page"]{color:var(--z-blue2)!important}
+.zh-actions{display:flex;align-items:center;gap:14px;margin-left:145px;margin-right:-13px}
+.zh .live-badge{display:inline-flex;align-items:center;gap:6px;font:600 12px/1 var(--z-font);letter-spacing:.06em;text-transform:uppercase;color:var(--z-muted)!important;text-decoration:none;padding:7px 10px;border-radius:999px;border:1px solid rgba(167,182,199,.25);background:transparent;box-shadow:none}
+.zh .live-badge i{width:8px;height:8px;border-radius:50%;background:#6b7787;display:block}
+.zh .live-badge.is-live{color:#fff!important;border-color:#ff3b5c}
+.zh .live-badge.is-live i{background:#ff3b5c;box-shadow:0 0 8px #ff3b5c}
+.zh-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(167,182,199,.25);background:transparent;color:var(--z-text);cursor:pointer}
+.zh-toggle .z-icon{width:24px;height:24px}
+@media (max-width:1240px){.zh-actions{margin-left:40px;margin-right:0}.zh-nav ul{gap:20px}}
+@media (max-width:960px){
+  .zh-actions{margin-left:auto}.zh-brand{padding-left:0}
+  .zh-join{display:none}
+  .zh-toggle{display:inline-flex}
+  .zh-nav{position:absolute;left:0;right:0;top:100%;background:rgba(7,11,18,.98);border-bottom:1px solid var(--z-line);display:none}
+  .zh-nav.open{display:block}
+  .zh-nav ul{flex-direction:column;padding:10px 20px 18px;gap:2px}
+  .zh-nav a{padding:13px 12px;font-size:17px}
+  .zh-nav .zh-nav-join{display:block;margin-top:8px}
+}
+@media (min-width:961px){.zh-nav .zh-nav-join{display:none}}
+@media (max-width:420px){.zh .live-badge .lb-label{font-size:11px}.zh-row{height:52px;min-height:52px}.zh-brand{font-size:22px;gap:12px;padding-left:4px}.zh-brand img{width:40px;height:40px}.zh-toggle{border:0;background:none;width:40px;height:40px}.zh-toggle svg,.zh-toggle .z-icon{width:30px;height:30px}}
+.z-mbr{display:none}
+
+/* Footer */
+.zf{position:relative;margin-top:64px;padding:120px 0 34px;background:linear-gradient(180deg,transparent,rgba(10,18,32,.9) 40%,#05080e);color:var(--z-muted);font-size:15px;overflow:hidden}
+.zf::before{content:"";position:absolute;inset:0 0 auto 0;height:140px;background:url("../img/mountains.svg") center top/cover no-repeat;opacity:.9;pointer-events:none}
+.zf-grid{position:relative;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.zf h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--z-text);margin:0 0 12px}
+.zf ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.zf a{color:var(--z-muted)!important;text-decoration:none}
+.zf a:hover{color:var(--z-text)!important;text-decoration:underline}
+.zf-brand{display:flex;align-items:center;gap:10px;color:var(--z-text);font-weight:800;font-size:18px;margin-bottom:10px}
+.zf-brand img{width:34px;height:34px}
+.zf-legal{position:relative;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;margin-top:34px;padding-top:18px;border-top:1px solid rgba(167,182,199,.14);font-size:14px}
+@media (max-width:760px){.zf-grid{grid-template-columns:1fr 1fr}.zf-grid>div:first-child{grid-column:1/-1}}
+
+/* Older pages: calm the old texture so they sit with the new shell */
+body.z.legacy{background:radial-gradient(1200px 500px at 70% -10%,rgba(25,175,255,.10),transparent 60%),var(--z-bg)}
+body.z.legacy::before,body.z.legacy::after{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.zh-join.z-btn.sm{min-height:42px;width:219px;padding:0;font-size:17.5px;font-weight:500;border-radius:8px}
+body.home .zh .live-badge{display:none}
+body.home .zh .live-badge.is-live{display:inline-flex}

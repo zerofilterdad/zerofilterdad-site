@@ -28,7 +28,10 @@
 <link rel="preload" href="assets/fonts/RussoOne-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css?v=5">
+<link rel="stylesheet" href="/assets/css/zfd-shell.css?v=3">
+<link rel="stylesheet" href="/assets/css/zfd-pages.css?v=2">
 <script>document.documentElement.className = document.documentElement.className.replace('no-js','js');</script>
+<script src="/assets/js/zfd-shell.js?v=1" defer></script>
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/live-status.js" defer></script>
 <script type="application/ld+json">
@@ -47,18 +50,16 @@
 }
 </script>
 </head>
-<body>
+<body class="z legacy">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap nav-row">
-    <a class="brand" href="/" aria-label="ZeroFilterDad home">
-      <picture><source srcset="assets/img/logo.webp" type="image/webp"><img src="assets/img/logo-160.png" width="40" height="40" alt="" decoding="async"></picture>
-      <span>ZeroFilterDad</span>
-    </a>
-    <div class="nav-wrap">
+<header class="zh">
+  <div class="z-wrap zh-row">
+    <a class="zh-brand" href="/" aria-label="ZeroFilterDad home"><picture><source srcset="/assets/img/logo.webp" type="image/webp"><img src="/assets/img/logo-160.png" width="38" height="38" alt="" decoding="async"></picture><span>ZeroFilterDad</span></a>
+    <nav class="zh-nav" id="zh-nav" aria-label="Main"><ul><li><a href="/streaming">Watch</a></li><li><a href="/#community">Community</a></li><li><a href="/#resources">Resources</a></li><li><a href="/merch">Merch</a></li><li><a href="/about">About</a></li><li class="zh-nav-join"><a class="z-btn primary" href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Join the community<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+    <div class="zh-actions">
       <a class="live-badge is-offline" href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer"><i aria-hidden="true"></i><span class="lb-label">Offline</span><span class="sr-only"> (opens in a new tab)</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
-      <nav aria-label="Main"><ul class="nav-list" id="nav-list"><li><a href="/streaming">Stream</a></li><li><a href="/beginner-guide">Guides</a></li><li><a href="/automation-guides" aria-current="page">Automation</a></li><li><a href="/projects">Projects</a></li><li><a href="/consulting">Work With Me</a></li><li><a href="/merch">Merch</a></li><li><a href="/#give-back">Give Back</a></li></ul></nav>
+      <a class="z-btn primary sm zh-join" href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Join the community<span class="sr-only"> (opens in a new tab)</span></a>
+      <button class="zh-toggle" id="zh-toggle" type="button" aria-expanded="false" aria-controls="zh-nav" aria-label="Menu"><svg class="z-icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
     </div>
   </div>
 </header>
@@ -108,18 +109,19 @@
   </div>
 </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-grid">
+<footer class="zf">
+  <div class="z-wrap">
+    <div class="zf-grid">
       <div>
-        <p class="eyebrow" style="margin-bottom:10px">ZeroFilterDad</p>
-        <p>Dad. Driver. Gamer. Zero filter. Live streams, honest guides, and creator automation.</p>
-        <p style="margin-top:10px"><a class="" href="#" data-u="hello" data-d="zerofilterdad.com" data-subject="ZeroFilterDad inquiry" data-show>hello [at] zerofilterdad [dot] com</a><noscript> hello [at] zerofilterdad [dot] com</noscript></p>
+        <p class="zf-brand"><img src="/assets/img/logo-160.png" width="34" height="34" alt="" loading="lazy" decoding="async">ZeroFilterDad</p>
+        <p>Good games. Real talk. Zero filter. Live streams, practical know-how and a community that keeps it real.</p>
+        <p><a href="#" data-u="hello" data-d="zerofilterdad.com" data-subject="ZeroFilterDad inquiry" data-show>hello [at] zerofilterdad [dot] com</a></p>
+        <p>Ready-made creator tools live at <a href="https://simplestackco.com/" target="_blank" rel="noopener">Simple Stack Co<span class="sr-only"> (opens in a new tab)</span></a>.</p>
       </div>
-      <div><h2>Explore</h2><ul><li><a href="/">Home</a></li><li><a href="/streaming">Stream</a></li><li><a href="/beginner-guide">Guides</a></li><li><a href="/automation-guides">Automation</a></li><li><a href="/projects">Projects</a></li><li><a href="/consulting">Work With Me</a></li><li><a href="/merch">Merch</a></li><li><a href="/#give-back">Give Back</a></li></ul></div>
-      <div><h2>Follow</h2><ul><li><a href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer">Twitch<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.tiktok.com/@zerofilterdad" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.youtube.com/@ZeroFilterDad" target="_blank" rel="noopener noreferrer">YouTube<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://x.com/Zerofilterdad" target="_blank" rel="noopener noreferrer">X<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://kick.com/zerofilterdad" target="_blank" rel="noopener noreferrer">Kick<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.instagram.com/zerofilterdadd/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Discord<span class="sr-only"> (opens in a new tab)</span></a></li></ul></div>
+      <div><h2>Explore</h2><ul><li><a href="/">Home</a></li><li><a href="/streaming">Watch</a></li><li><a href="/beginner-guide">Beginner guide</a></li><li><a href="/automation-guides">Automation guides</a></li><li><a href="/projects">Projects</a></li><li><a href="/consulting">Work with me</a></li><li><a href="/merch">Merch</a></li><li><a href="/about">About</a></li><li><a href="/about#give-back">Give back</a></li></ul></div>
+      <div><h2>Follow</h2><ul><li><a href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer">Twitch<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.youtube.com/@ZeroFilterDad" target="_blank" rel="noopener noreferrer">YouTube<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.tiktok.com/@zerofilterdad" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://x.com/Zerofilterdad" target="_blank" rel="noopener noreferrer">X<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.instagram.com/zerofilterdadd/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://kick.com/zerofilterdad" target="_blank" rel="noopener noreferrer">Kick<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Discord<span class="sr-only"> (opens in a new tab)</span></a></li></ul></div>
     </div>
-    <div class="foot-legal"><span>&copy; 2026 ZeroFilterDad</span><span><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span><span>Dad. Driver. Gamer. Zero filter.</span></div>
+    <div class="zf-legal"><span>&copy; 2026 ZeroFilterDad</span><span><a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></span><span>Dad. Driver. Gamer. Zero filter.</span></div>
   </div>
 </footer>
 </body>
