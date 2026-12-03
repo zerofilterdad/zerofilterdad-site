@@ -1,4 +1,51 @@
+# zerofilterdad.com robots.txt
+# Open to search engines and AI answer engines. Nothing is blocked.
+# Note: Cloudflare can still block AI crawlers at the edge (Security > Bots / AI Crawl Control),
+# no matter what this file says. Check that setting in the Cloudflare dashboard.
+
 User-agent: *
+Allow: /
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI search and answer engines
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Product tokens (not crawlers): allow use in Google and Apple AI features
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://zerofilterdad.com/sitemap.xml
