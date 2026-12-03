@@ -1,15 +1,30 @@
 # ZeroFilterDad
 
-> Dad. Driver. Gamer. Zero filter. Live streams, practical know-how, and a community with zero filter. https://zerofilterdad.com/
+> ZeroFilterDad is a dad, driver and gamer who streams on Twitch, YouTube and Kick and writes free, plain-English guides on OBS setup, live streaming and creator automation. The brand is run by Zero Filter Studios. https://zerofilterdad.com/
 
-## Pages
-- [ZeroFilterDad](https://zerofilterdad.com/): Streams, practical know-how, and a community with zero filter. Catch ZeroFilterDad live, hop in the Discord, or grab some merch.
-- [About ZeroFilterDad](https://zerofilterdad.com/about): Meet ZeroFilterDad: gaming, creating, and talking about it with zero filter. Stream schedule, Wounded Warrior Project, work with me, and straight answers.
-- [Streaming](https://zerofilterdad.com/streaming): Stream schedule and where to watch ZeroFilterDad on Twitch, TikTok, Kick and more.
-- [Merch](https://zerofilterdad.com/merch): Official ZeroFilterDad merch on Fourthwall, made to order.
-- [Consulting](https://zerofilterdad.com/consulting): One-on-one consulting for streaming and creator automation, including OBS setup and clip workflows, plus editing and AI help. Contact for pricing.
-- [Beginner Streaming Guide](https://zerofilterdad.com/beginner-guide): 10 things I wish I knew before I started streaming, without the filler. The free guide isn't published yet.
-- [Automation Guides](https://zerofilterdad.com/automation-guides): Creator automation guides: clips, scheduling, multistreaming and AI assistants.
-- [Projects in development](https://zerofilterdad.com/projects): Concept visuals for tools in development at ZeroFilterDad. These are not finished products, and nothing here is for sale.
-- [Privacy Policy](https://zerofilterdad.com/privacy): Privacy Policy for ZeroFilterDad, covering the website email list and Zero Stream Manager.
-- [Terms of Service](https://zerofilterdad.com/terms): Terms of Service for Zero Stream Manager, a personal desktop app from ZeroFilterDad / Zero Filter Studios.
+## Guides
+- [Beginner Streaming Guide](https://zerofilterdad.com/beginner-guide): 10 things to know before you start streaming: gear order (audio first), a simple OBS setup, picking a platform and schedule, branding on a budget, streaming to an empty room, clips, community, when to spend money, streaming with a family and a day job, and mistakes to skip.
+- [Automation Guides](https://zerofilterdad.com/automation-guides): Hub for creator automation guides.
+- [Clip pipeline](https://zerofilterdad.com/automation-guides/clip-pipeline): Turn every stream into short-form clips with the OBS Replay Buffer, vertical edits, captions and scheduled posting.
+- [Scheduled posting](https://zerofilterdad.com/automation-guides/scheduled-posting): Plan and schedule a week of creator posts in one sitting, with free platform schedulers and human approval for every post.
+
+## Work with ZeroFilterDad
+- [Consulting](https://zerofilterdad.com/consulting): One-on-one consulting for streaming setup (OBS, audio, overlays, encoding), editing workflows, creator automation and AI assistants, and growing a channel from scratch. Book a 30-minute intro call or a 60-minute consultation. Contact for pricing.
+
+## Channel
+- [Home](https://zerofilterdad.com/): Latest videos, community and where to start.
+- [About](https://zerofilterdad.com/about): Who ZeroFilterDad is, the stream schedule, Wounded Warrior Project fundraising and straight answers about starting to stream.
+- [Stream schedule](https://zerofilterdad.com/streaming): Stream schedule in Central time and where to watch on Twitch, TikTok, Kick and more.
+- [Merch](https://zerofilterdad.com/merch): Official ZeroFilterDad merch, made to order on Fourthwall.
+- [Discord](https://discord.gg/AvTQnnGdca): The ZeroFilterDad community.
+
+## Software
+- [Zero Filter Broadcast](https://broadcast.zerofilterdad.com/): In development. Not available to download yet. A Windows app for creators. Write a post once, check how it looks on each channel, approve it, and it goes out on time. Nothing is posted until you approve it.
+- [Projects in development](https://zerofilterdad.com/projects): Concept visuals for tools in development. Not finished products, and nothing there is for sale.
+
+## Legal
+- [Privacy Policy](https://zerofilterdad.com/privacy)
+- [Terms of Service](https://zerofilterdad.com/terms)
+
+## Related
+- [Simple Stack Co](https://simplestackco.com/): Printable planners, binders and work kits, including tools for creators.

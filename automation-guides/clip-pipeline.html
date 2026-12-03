@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clip Pipeline: Stream Clips to Short-Form | ZeroFilterDad</title>
+<meta name="description" content="Turn every stream into short-form clips: save moments with the OBS Replay Buffer, cut them vertical, add captions and schedule them to TikTok, Shorts and Reels.">
+<meta name="theme-color" content="#050608">
+<link rel="canonical" href="https://zerofilterdad.com/automation-guides/clip-pipeline">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ZeroFilterDad">
+<meta property="og:title" content="Clip Pipeline: Stream Clips to Short-Form | ZeroFilterDad">
+<meta property="og:description" content="Turn every stream into short-form clips: save moments with the OBS Replay Buffer, cut them vertical, add captions and schedule them to TikTok, Shorts and Reels.">
+<meta property="og:image" content="https://zerofilterdad.com/assets/img/og/clip-pipeline.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Zerofilterdad">
+<meta property="og:url" content="https://zerofilterdad.com/automation-guides/clip-pipeline">
+<meta property="og:locale" content="en_US">
+<meta property="og:image:alt" content="Clip pipeline guide by ZeroFilterDad">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:title" content="Clip Pipeline: Stream Clips to Short-Form | ZeroFilterDad">
+<meta name="twitter:description" content="Turn every stream into short-form clips: save moments with the OBS Replay Buffer, cut them vertical, add captions and schedule them to TikTok, Shorts and Reels.">
+<meta name="twitter:image" content="https://zerofilterdad.com/assets/img/og/clip-pipeline.jpg">
+<meta name="twitter:image:alt" content="Clip pipeline guide by ZeroFilterDad">
+<link rel="preload" href="/assets/fonts/RussoOne-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=5">
+<link rel="stylesheet" href="/assets/css/zfd-shell.css?v=3">
+<link rel="stylesheet" href="/assets/css/zfd-pages.css?v=3">
+<script>document.documentElement.className = document.documentElement.className.replace('no-js','js');</script>
+<script src="/assets/js/zfd-shell.js?v=1" defer></script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/live-status.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://zerofilterdad.com/#website",
+      "url": "https://zerofilterdad.com/",
+      "name": "ZeroFilterDad",
+      "description": "Streams, practical know-how, and a community with zero filter. Catch ZeroFilterDad live, hop in the Discord, or grab some merch.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://zerofilterdad.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://zerofilterdad.com/#organization",
+      "name": "ZeroFilterDad",
+      "alternateName": [
+        "Zero Filter Dad",
+        "Zero Filter Studios"
+      ],
+      "url": "https://zerofilterdad.com/",
+      "logo": "https://zerofilterdad.com/assets/img/logo.png",
+      "sameAs": [
+        "https://www.twitch.tv/zerofilterdad",
+        "https://www.youtube.com/@ZeroFilterDad",
+        "https://www.tiktok.com/@zerofilterdad",
+        "https://x.com/Zerofilterdad",
+        "https://www.instagram.com/zerofilterdadd/",
+        "https://kick.com/zerofilterdad",
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://zerofilterdad.com/#person",
+      "name": "ZeroFilterDad",
+      "alternateName": "Zero Filter Dad",
+      "url": "https://zerofilterdad.com/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://zerofilterdad.com/assets/img/zerofilterdad-hero.png",
+        "width": 560,
+        "height": 996
+      },
+      "description": "Dad. Driver. Gamer. Zero filter. Live streams, honest guides, and creator automation.",
+      "sameAs": [
+        "https://www.twitch.tv/zerofilterdad",
+        "https://www.youtube.com/@ZeroFilterDad",
+        "https://www.tiktok.com/@zerofilterdad",
+        "https://x.com/Zerofilterdad",
+        "https://www.instagram.com/zerofilterdadd/",
+        "https://kick.com/zerofilterdad",
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/"
+      ],
+      "jobTitle": "Streamer and creator automation consultant",
+      "knowsAbout": [
+        "OBS Studio",
+        "Live streaming",
+        "Twitch",
+        "YouTube",
+        "Creator automation",
+        "Short-form video clips",
+        "Discord community building"
+      ],
+      "worksFor": {
+        "@id": "https://zerofilterdad.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zerofilterdad.com/automation-guides/clip-pipeline#webpage",
+      "url": "https://zerofilterdad.com/automation-guides/clip-pipeline",
+      "name": "Clip Pipeline: Stream Clips to Short-Form | ZeroFilterDad",
+      "description": "Turn every stream into short-form clips: save moments with the OBS Replay Buffer, cut them vertical, add captions and schedule them to TikTok, Shorts and Reels.",
+      "isPartOf": {
+        "@id": "https://zerofilterdad.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://zerofilterdad.com/automation-guides/clip-pipeline#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://zerofilterdad.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://zerofilterdad.com/automation-guides/clip-pipeline#article",
+      "headline": "Clip pipeline: turn every stream into short-form clips",
+      "name": "Clip Pipeline: Stream Clips to Short-Form | ZeroFilterDad",
+      "description": "Turn every stream into short-form clips: save moments with the OBS Replay Buffer, cut them vertical, add captions and schedule them to TikTok, Shorts and Reels.",
+      "url": "https://zerofilterdad.com/automation-guides/clip-pipeline",
+      "image": "https://zerofilterdad.com/assets/img/og/clip-pipeline.jpg",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@id": "https://zerofilterdad.com/#person"
+      },
+      "publisher": {
+        "@id": "https://zerofilterdad.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://zerofilterdad.com/automation-guides/clip-pipeline#webpage"
+      },
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://zerofilterdad.com/automation-guides#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://zerofilterdad.com/automation-guides/clip-pipeline#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://zerofilterdad.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Automation Guides",
+          "item": "https://zerofilterdad.com/automation-guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Clip pipeline",
+          "item": "https://zerofilterdad.com/automation-guides/clip-pipeline"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="z legacy">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="zh">
+  <div class="z-wrap zh-row">
+    <a class="zh-brand" href="/" aria-label="ZeroFilterDad home"><picture><source srcset="/assets/img/logo.webp" type="image/webp"><img src="/assets/img/logo-160.png" width="38" height="38" alt="" decoding="async"></picture><span>ZeroFilterDad</span></a>
+    <nav class="zh-nav" id="zh-nav" aria-label="Main"><ul><li><a href="/streaming">Watch</a></li><li><a href="/#community">Community</a></li><li><a href="/#resources">Resources</a></li><li><a href="/merch">Merch</a></li><li><a href="/about">About</a></li><li class="zh-nav-join"><a class="z-btn primary" href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Join the community<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+    <div class="zh-actions">
+      <a class="live-badge is-offline" href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer"><i aria-hidden="true"></i><span class="lb-label">Offline</span><span class="sr-only"> (opens in a new tab)</span></a>
+      <a class="z-btn primary sm zh-join" href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Join the community<span class="sr-only"> (opens in a new tab)</span></a>
+      <button class="zh-toggle" id="zh-toggle" type="button" aria-expanded="false" aria-controls="zh-nav" aria-label="Menu"><svg class="z-icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page-hero">
+  <p class="eyebrow"><a href="/automation-guides">Automation guides</a></p>
+  <h1 class="chrome">Clip pipeline: turn every stream into short-form clips</h1>
+  <p class="lead">Save the best moments while you stream, cut them to vertical, caption them and post them, with as little hands-on time as possible.</p>
+  <p class="z-byline">By <a href="/about">ZeroFilterDad</a> &middot; Published <time datetime="2026-12-02">Dec 2, 2026</time></p>
+</div>
+<section aria-label="Guide">
+  <div class="wrap">
+    <article class="z-article">
+      <div class="z-answer"><p><strong>Short version:</strong> Turn on the OBS Replay Buffer and set a hotkey. Press it when something good happens. After the stream, cut each saved moment to a vertical clip of under a minute, add captions, and schedule it to TikTok, YouTube Shorts and Instagram Reels.</p></div>
+
+      <h2 id="why">Why build a clip pipeline?</h2>
+      <div class="z-answer"><p>Short clips are one of the best ways for new viewers to find a small streamer. A repeatable pipeline means every stream feeds your short-form channels without eating your whole week.</p></div>
+      <p>You don&rsquo;t need perfect edits. Aim for two or three good clips from every stream, posted on a steady rhythm.</p>
+
+      <h2 id="capture">Step 1: How do I save moments while I stream?</h2>
+      <div class="z-answer"><p>Use the OBS Replay Buffer. It keeps the last few seconds of your stream in memory. When something good happens, press your Save Replay hotkey and OBS writes that moment to a file.</p></div>
+      <ol>
+        <li>In OBS, open <strong>Settings &gt; Output</strong> and turn on <strong>Replay Buffer</strong>. Set the maximum replay time. 30 to 60 seconds is a good start.</li>
+        <li>Open <strong>Settings &gt; Hotkeys</strong> and set a key for <strong>Save Replay</strong>. Put it somewhere you can reach without looking.</li>
+        <li>Click <strong>Start Replay Buffer</strong> when you go live. You can also set OBS to start it automatically with the stream.</li>
+        <li>Press the hotkey right after a good moment. The file lands in your recording folder.</li>
+      </ol>
+      <p>Your viewers can help too. On Twitch, viewers can make clips from your stream, and you can collect the best ones afterward.</p>
+
+      <h2 id="pick">Step 2: Which moments make good clips?</h2>
+      <div class="z-answer"><p>Pick moments with a clear start, a payoff and an ending: a big play, a funny fail, a strong reaction or a useful tip. If you have to explain the setup for 30 seconds, it isn&rsquo;t a clip.</p></div>
+      <ul>
+        <li><strong>Hook in the first two seconds.</strong> Start right before the action.</li>
+        <li><strong>One idea per clip.</strong> Split a long moment into two clips instead of one long one.</li>
+        <li><strong>Sound matters.</strong> Your reaction is often the best part. Keep your mic clear over the game.</li>
+      </ul>
+
+      <h2 id="edit">Step 3: How do I make a clip vertical?</h2>
+      <div class="z-answer"><p>Set your project to 1080 x 1920 (9:16). Put the gameplay in the middle or the top, your camera above or below it, and keep important text away from the edges, where the app buttons cover it.</p></div>
+      <ul>
+        <li><strong>Free editors work fine.</strong> DaVinci Resolve is free, and CapCut has a free tier.</li>
+        <li><strong>Make a template once.</strong> Save the layout (gameplay crop, camera position, caption style) so every clip starts from the same project.</li>
+        <li><strong>Keep it short.</strong> Under a minute is a good target for most gaming clips.</li>
+      </ul>
+
+      <h2 id="captions">Step 4: Do I need captions?</h2>
+      <div class="z-answer"><p>Yes. Many people watch short-form with the sound off. Use your editor&rsquo;s auto-caption feature, fix any wrong words, and burn the captions into the video.</p></div>
+      <p>Big, high-contrast captions in the middle of the screen are easier to read than small text at the bottom.</p>
+
+      <h2 id="post">Step 5: How do I post clips without doing it by hand every day?</h2>
+      <div class="z-answer"><p>Batch your posting. Upload a week of clips in one sitting and use each platform&rsquo;s scheduler, or a scheduling app, to post them at set times. Always review a post before it goes out.</p></div>
+      <p>The full workflow is in the <a href="/automation-guides/scheduled-posting">scheduled posting guide</a>.</p>
+
+      <h2 id="automate">Which parts can I automate?</h2>
+      <div class="z-answer"><p>Saving moments, naming files, moving them to an editing folder and scheduling posts can all run on autopilot. Picking the moment and checking the final clip should stay with you.</p></div>
+      <ul>
+        <li><strong>Automate:</strong> Replay Buffer starting with the stream, file naming, folder sorting, upload scheduling and reminders.</li>
+        <li><strong>Keep human:</strong> choosing the best moments, the hook, and the final check before anything goes public.</li>
+      </ul>
+
+      <h2 id="checklist">Clip pipeline checklist</h2>
+      <ol>
+        <li>Replay Buffer on, hotkey set.</li>
+        <li>Save two to five moments per stream.</li>
+        <li>Cut each to vertical from your saved template.</li>
+        <li>Add and fix captions.</li>
+        <li>Schedule the week&rsquo;s clips in one sitting.</li>
+        <li>Check which clips did best, and do more of that.</li>
+      </ol>
+    </article>
+  </div>
+</section>
+<section aria-labelledby="want-h">
+  <div class="wrap">
+    <div class="card accent">
+      <h2 id="want-h" class="chrome" style="font-size:1.8rem">Want this set up for you?</h2>
+      <p style="margin-top:10px">I can walk you through your clip workflow one-on-one, on your actual setup.</p>
+      <div class="cta-row" style="margin-top:22px"><a class="cta primary" href="/consulting">Work with me</a><a class="cta" href="/automation-guides">All automation guides</a><a class="cta" href="/beginner-guide">Beginner streaming guide</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="zf">
+  <div class="z-wrap">
+    <div class="zf-grid">
+      <div>
+        <p class="zf-brand"><img src="/assets/img/logo-160.png" width="34" height="34" alt="" loading="lazy" decoding="async">ZeroFilterDad</p>
+        <p>Good games. Real talk. Zero filter. Live streams, practical know-how and a community that keeps it real.</p>
+        <p><a href="#" data-u="hello" data-d="zerofilterdad.com" data-subject="ZeroFilterDad inquiry" data-show>hello [at] zerofilterdad [dot] com</a></p>
+        <p>Ready-made creator tools live at <a href="https://simplestackco.com/" target="_blank" rel="noopener">Simple Stack Co<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+      <div><h2>Explore</h2><ul><li><a href="/">Home</a></li><li><a href="/streaming">Watch</a></li><li><a href="/beginner-guide">Beginner guide</a></li><li><a href="/automation-guides">Automation guides</a></li><li><a href="/projects">Projects</a></li><li><a href="https://broadcast.zerofilterdad.com/">Zero Filter Broadcast</a></li><li><a href="/consulting">Work with me</a></li><li><a href="/merch">Merch</a></li><li><a href="/about">About</a></li><li><a href="/about#give-back">Give back</a></li></ul></div>
+      <div><h2>Follow</h2><ul><li><a href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer">Twitch<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.youtube.com/@ZeroFilterDad" target="_blank" rel="noopener noreferrer">YouTube<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.tiktok.com/@zerofilterdad" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://x.com/Zerofilterdad" target="_blank" rel="noopener noreferrer">X<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.instagram.com/zerofilterdadd/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://kick.com/zerofilterdad" target="_blank" rel="noopener noreferrer">Kick<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Discord<span class="sr-only"> (opens in a new tab)</span></a></li></ul></div>
+    </div>
+    <div class="zf-legal"><span>&copy; 2026 ZeroFilterDad</span><span><a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></span><span>Dad. Driver. Gamer. Zero filter.</span></div>
+  </div>
+</footer>
+</body>
+</html>
