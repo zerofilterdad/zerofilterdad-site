@@ -42,7 +42,7 @@ body.z.legacy th,body.z.legacy td{border-bottom-color:rgba(120,170,220,.16)}
 body.z.legacy .clip-frame{border-radius:10px;border:1.5px solid rgba(200,225,250,.55)}
 body.z.legacy .clip-fallback{font:600 14px var(--z-font);letter-spacing:0;text-transform:none}
 body.z.legacy .clip-meta h3{font-size:19px}
-body.z.legacy .legal{max-width:760px;font-size:17px}
+body.z.legacy .legal{max-width:760px;font-size:17px;overflow-wrap:anywhere}
 body.z.legacy .legal h2{font:800 22px var(--z-font);letter-spacing:-.01em;text-transform:none}
 body.z.legacy main{padding-bottom:40px}
 @media (max-width:700px){
@@ -69,3 +69,21 @@ body.z.legacy .zf h3{font-family:var(--z-font)}
   body.z.legacy .grid.c4 .card h3{font-size:16px}
 }
 @media (max-width:420px){.zh .live-badge.is-offline{display:none}}
+/* merch grid, projects, donate: same type and chrome as the mockup */
+body.z.legacy .fw-price{font:800 22px/1.1 var(--z-font);letter-spacing:-.02em}
+body.z.legacy .fw-swatch{font:600 12px var(--z-font);letter-spacing:0;text-transform:none}
+body.z.legacy .fw-noimg{font:600 14px var(--z-font);letter-spacing:0;text-transform:none;color:#a7b6c7}
+body.z.legacy .project-badge,body.z.legacy .project-code,body.z.legacy .project-concept{
+  font-family:var(--z-font);letter-spacing:0;text-transform:none;font-weight:600
+}
+body.z.legacy .donate-gives,body.z.legacy .donate-stat{
+  font-family:var(--z-font);letter-spacing:0;text-transform:none
+}
+body.z.legacy .donate-stat{font-weight:800;font-size:22px}
+body.z.legacy .zf h3{font:700 15px/1.2 var(--z-font);letter-spacing:.04em;text-transform:uppercase}
+body.z.legacy .card.with-photo,body.z.legacy .split-photo{border-radius:12px}
+@media (max-width:360px){
+  body.z.legacy .grid.c4{grid-template-columns:1fr}
+  body.z.legacy .top-clips-grid{grid-template-columns:1fr}
+  body.z.legacy .cta{min-height:42px;font-size:16px}
+}
