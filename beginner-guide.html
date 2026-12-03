@@ -37,16 +37,117 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Beginner Streaming Guide | ZeroFilterDad",
-  "description": "What ZeroFilterDad wishes he knew before he started streaming.",
-  "url": "https://zerofilterdad.com/beginner-guide",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "ZeroFilterDad",
-    "url": "https://zerofilterdad.com/"
-  },
-  "inLanguage": "en"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://zerofilterdad.com/#website",
+      "url": "https://zerofilterdad.com/",
+      "name": "ZeroFilterDad",
+      "description": "Streams, practical know-how, and a community with zero filter. Catch ZeroFilterDad live, hop in the Discord, or grab some merch.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://zerofilterdad.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://zerofilterdad.com/#organization",
+      "name": "ZeroFilterDad",
+      "alternateName": [
+        "Zero Filter Dad",
+        "Zero Filter Studios"
+      ],
+      "url": "https://zerofilterdad.com/",
+      "logo": "https://zerofilterdad.com/assets/img/logo.png",
+      "sameAs": [
+        "https://www.twitch.tv/zerofilterdad",
+        "https://www.youtube.com/@ZeroFilterDad",
+        "https://www.tiktok.com/@zerofilterdad",
+        "https://x.com/Zerofilterdad",
+        "https://www.instagram.com/zerofilterdadd/",
+        "https://kick.com/zerofilterdad",
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://zerofilterdad.com/#person",
+      "name": "ZeroFilterDad",
+      "alternateName": "Zero Filter Dad",
+      "url": "https://zerofilterdad.com",
+      "image": "https://zerofilterdad.com/assets/img/logo.png",
+      "description": "Dad. Driver. Gamer. Zero filter. Live streams, honest guides, and creator automation.",
+      "sameAs": [
+        "https://www.twitch.tv/zerofilterdad",
+        "https://www.youtube.com/@ZeroFilterDad",
+        "https://www.tiktok.com/@zerofilterdad",
+        "https://x.com/Zerofilterdad",
+        "https://www.instagram.com/zerofilterdadd/",
+        "https://kick.com/zerofilterdad",
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zerofilterdad.com/beginner-guide#webpage",
+      "url": "https://zerofilterdad.com/beginner-guide",
+      "name": "Beginner Streaming Guide | ZeroFilterDad",
+      "description": "What ZeroFilterDad wishes he knew before he started streaming.",
+      "isPartOf": {
+        "@id": "https://zerofilterdad.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://zerofilterdad.com/beginner-guide#breadcrumb"
+      },
+      "publisher": {
+        "@id": "https://zerofilterdad.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://zerofilterdad.com/beginner-guide#article",
+      "headline": "Beginner Streaming Guide",
+      "name": "Beginner Streaming Guide | ZeroFilterDad",
+      "description": "What ZeroFilterDad wishes he knew before he started streaming.",
+      "url": "https://zerofilterdad.com/beginner-guide",
+      "image": "https://zerofilterdad.com/assets/img/og-image.jpg",
+      "datePublished": "2026-10-29",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@id": "https://zerofilterdad.com/#person"
+      },
+      "publisher": {
+        "@id": "https://zerofilterdad.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://zerofilterdad.com/beginner-guide#webpage"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://zerofilterdad.com/beginner-guide#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://zerofilterdad.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Beginner Streaming Guide",
+          "item": "https://zerofilterdad.com/beginner-guide"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
