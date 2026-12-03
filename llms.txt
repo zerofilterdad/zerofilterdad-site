@@ -19,7 +19,7 @@
 - [Discord](https://discord.gg/AvTQnnGdca): The ZeroFilterDad community.
 
 ## Software
-- [Zero Filter Broadcast](https://broadcast.zerofilterdad.com/): A Windows app for creators. Write a post once, check how it looks on each channel, approve it, and it goes out on time. Nothing is posted until you approve it.
+- [Zero Filter Broadcast](https://broadcast.zerofilterdad.com/): In development. Not available to download yet. A Windows app for creators. Write a post once, check how it looks on each channel, approve it, and it goes out on time. Nothing is posted until you approve it.
 - [Projects in development](https://zerofilterdad.com/projects): Concept visuals for tools in development. Not finished products, and nothing there is for sale.
 
 ## Legal
