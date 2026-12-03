@@ -8,7 +8,10 @@
    - Talking motion: while a line plays, the mascot moves with the loudness of the actual audio (Web Audio
      AnalyserNode). This is a rough amplitude prototype, not true mouth shapes; that needs a layered
      animation-ready Mini Zero asset set (pending owner review).
-   - Respects prefers-reduced-motion (no typing effect, no idle float, no loop video). */
+   - Animated puppet (assets/js/mz-puppet.js): loaded only when Mini Zero scrolls into view. Mouth follows
+     precomputed Rhubarb mouth shapes plus live loudness; each line has a setup gesture and a punchline reaction.
+     If canvas or the asset fails, the old loop video / still image is used.
+   - Respects prefers-reduced-motion (no typing effect, no idle float, no loop video, no puppet: static image). */
 (function () {
   'use strict';
   var panel = document.getElementById('mz-panel');
@@ -29,6 +32,7 @@
   var stopBtn = document.getElementById('mz-stop');
   var closeBtn = document.getElementById('mz-close');
   var avatar = panel.querySelector('.mz-avatar');
+  var pup = null;   // window.MZPuppet once loaded
 
   function ss(k, v) { try { if (v === undefined) { return sessionStorage.getItem(k); } sessionStorage.setItem(k, v); } catch (e) {} return null; }
   function ls(k, v) { try { if (v === undefined) { return localStorage.getItem(k); } localStorage.setItem(k, v); } catch (e) {} return null; }
@@ -113,10 +117,11 @@
     char.classList.toggle('talking', on);
     if (avatar) { avatar.classList.toggle('talking', on); }
     if (stopBtn) { stopBtn.hidden = !on; }
-    if (!on) { cancelAnimationFrame(raf); char.style.removeProperty('--amp'); if (avatar) { avatar.style.removeProperty('--amp'); } char.classList.remove('amp'); }
+    if (!on) { if (pup) { pup.amp(0); } cancelAnimationFrame(raf); char.style.removeProperty('--amp'); if (avatar) { avatar.style.removeProperty('--amp'); } char.classList.remove('amp'); }
   }
   function stopAudio() {
     if (audio) { audio.pause(); audio.removeAttribute('src'); audio = null; }
+    if (pup) { pup.stop(); }
     talking(false);
   }
   function meter() {
@@ -124,15 +129,17 @@
     analyser.getByteTimeDomainData(buf);
     var sum = 0; for (var i = 0; i < buf.length; i++) { var v = (buf[i] - 128) / 128; sum += v * v; }
     var amp = Math.min(1, Math.sqrt(sum / buf.length) * 4);
+    if (pup) { pup.amp(amp); }
     char.style.setProperty('--amp', amp.toFixed(3));
     if (avatar) { avatar.style.setProperty('--amp', amp.toFixed(3)); }
     raf = requestAnimationFrame(meter);
   }
-  function play(key) {
+  function play(key, hint) {
     stopAudio();                                   // always stop the previous line first, even if this reply is silent
-    if (!hasAudio || muted || !key) { return; }
+    if (!hasAudio || muted || !key) { if (pup) { pup.perform(key || hint || 'text', null); } return; }
     var a = new Audio('/assets/audio/mz-' + key + '.mp3');
     audio = a;
+    if (pup) { pup.perform(key, a); }
     a.preload = 'auto';
     a.addEventListener('playing', function () {
       if (audio !== a) { return; }
@@ -194,7 +201,7 @@
     var d = DEST[dest];
     say(d.text, { instant: true });
     if (d.href) { link.hidden = false; link.href = d.href; link.textContent = d.label + ' \u203A'; } else { link.hidden = true; }
-    play(d.audio);
+    play(d.audio, dest);
   }
   link.addEventListener('click', function (e) {
     var h = link.getAttribute('href'); if (!h || h.charAt(0) !== '#') { return; }
@@ -272,9 +279,34 @@
   /* ---------- Idle loop (existing approved animation), fetched only when visible ---------- */
   var still = char.querySelector('img');
   var vid = document.getElementById('mz-vid');
+  function loadPuppet(fallback) {
+    var art = char.querySelector('.mz-launch-art');
+    var cv = document.createElement('canvas');
+    if (!art || !cv.getContext || !cv.getContext('2d') || !window.Promise) { fallback(); return; }
+    var sc = document.createElement('script');
+    sc.src = '/assets/js/mz-puppet.js?v=1'; sc.async = true;
+    sc.onerror = fallback;
+    sc.onload = function () {
+      var P = window.MZPuppet; if (!P) { fallback(); return; }
+      P.load().then(function () {
+        cv.className = 'mz-pup'; cv.setAttribute('aria-hidden', 'true');
+        art.appendChild(cv);
+        if (!P.mount(cv, { cx: 272, bottom: 722, h: 778 })) { cv.remove(); fallback(); return; }
+        char.classList.add('has-pup');
+        var hero = document.createElement('div'); hero.className = 'mz-hero';
+        var stage = document.createElement('canvas'); stage.className = 'mz-stage'; stage.id = 'mz-stage'; stage.setAttribute('aria-hidden', 'true');
+        text.parentNode.insertBefore(hero, text); hero.appendChild(stage); hero.appendChild(text);
+        P.mount(stage, { cx: 272, bottom: 610, h: 660 });
+        panel.classList.add('has-pup');
+        pup = P;
+      }, function () { cv.remove(); fallback(); });
+    };
+    document.head.appendChild(sc);
+  }
   function loadLoop() {
     if (reduce || !still) { return; }
-    function start() {
+    function start() { loadPuppet(startLoop); }
+    function startLoop() {
       var ua = navigator.userAgent;
       var webkit = /iP(hone|ad|od)/.test(ua) || (/^((?!chrome|android|crios|fxios|edg).)*safari/i.test(ua));
       var canWebm = vid && vid.canPlayType && vid.canPlayType('video/webm; codecs="vp9"');
