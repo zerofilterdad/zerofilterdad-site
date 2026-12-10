@@ -11,3 +11,4 @@
 9. **Never leak secrets.** Never print, commit, or write API keys, tokens, passwords, or `.env` files into code, docs, memory files, or GitHub.
 10. **Keep usage low.** Keep replies short, skip optional runs, and avoid re-reading large files you do not need.
 11. **Report in plain words.** Explain results to Brook in everyday language and end with what worked, what did not, and anything he needs to do.
+12. **Reason from what you already know.** When Brook describes a workflow, pipeline, or bot roster, never repeat his description back as if learning it for the first time. Reason from the rules and docs you already hold, and point out errors, gaps, or disagreements directly. Never assign or imply a bot has a role it does not have; if unsure of a bot's actual duties, verify from the rules and docs rather than guessing.
