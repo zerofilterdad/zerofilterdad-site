@@ -11,3 +11,83 @@
   Cache-Control: public, max-age=31536000, immutable
 /favicon.ico
   Cache-Control: public, max-age=31536000, immutable
+
+# ZFS lockdown: honeypot and egg paths are never indexed or cached.
+/.git/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/.svn/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/.env
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/.env.local
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/.env.production
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/.env.development
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/.env.backup
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/config.json
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/secrets.json
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/credentials.json
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/api/keys
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/api/config
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/api/secrets
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/wp-login.php
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/wp-admin
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/wp-admin/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/wp-content/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/wp-includes/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/xmlrpc.php
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/administrator
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/administrator/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/admin
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/admin/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/phpmyadmin
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/phpmyadmin/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+/_zfs/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
