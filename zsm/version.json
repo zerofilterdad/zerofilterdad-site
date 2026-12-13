@@ -1,0 +1,6 @@
+{
+  "version": "1.1.0",
+  "commit": "146f0d941da4b449d4939a45dade2627a9fabe02",
+  "notes": "Logins, settings and the OBS password are now encrypted on disk\nTwitch Connect uses the Zero Filter Studios app (no keys to paste)\nX live chat relay and Kick sign-in broker added (off until set up)\nOpt-in update check at startup",
+  "pubDate": "2026-12-13T22:10:00Z"
+}
