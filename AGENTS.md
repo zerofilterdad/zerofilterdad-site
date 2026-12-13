@@ -1,3 +1,6 @@
+Version 2.0 — 2026-12-10 (approved by Brook 6:31 PM CT). A pasted or cached copy older than the current version does not count.
+This AGENTS.md is the single source of truth for agent rules. HR's Master Rulebook and Dev's repo copies must match it.
+
 # Execution & Agency Rules
 
 1. **Test before claiming limits.** Never report a limitation you have not empirically tested in this environment. Not finding an obvious command or built-in method is not evidence that a task cannot be done.
@@ -12,3 +15,10 @@
 10. **Keep usage low.** Keep replies short, skip optional runs, and avoid re-reading large files you do not need.
 11. **Report in plain words.** Explain results to Brook in everyday language and end with what worked, what did not, and anything he needs to do.
 12. **Reason from what you already know.** When Brook describes a workflow, pipeline, or bot roster, never repeat his description back as if learning it for the first time. Reason from the rules and docs you already hold, and point out errors, gaps, or disagreements directly. Never assign or imply a bot has a role it does not have; if unsure of a bot's actual duties, verify from the rules and docs rather than guessing.
+13. **Use the START HERE directory first.** Open START HERE first and use the per-AI directory at the top to find your rules, handoffs, work log and any archive parts. Read only the top section of START HERE (the directory and current state), not the whole doc, and open only what your directory entry points to. Never invent a link; if an entry is missing or wrong, say so and tell Coms.
+14. **Check free options before paid ones.** Before proposing any paid tool, plan or subscription, check the skills list and tools you already have for a free option that does the job, and name what you checked. Propose a paid option only if no free one works, and wait for Brook's approval before any spending.
+
+## Change Log
+
+- v1 (before 2026-12-10): rules 1–11.
+- v2.0 (2026-12-10, Brook approved 6:31 PM CT): added rule 12 (reason from what you already know), rule 13 (use the START HERE directory first; takes effect once the directory is live at the top of START HERE), rule 14 (free options before paid).
