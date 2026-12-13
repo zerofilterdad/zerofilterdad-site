@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nice try.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;background:#0b0f1a;color:#e8eefc;font:16px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{min-height:100%;display:grid;place-items:center;padding:24px;box-sizing:border-box}
+.egg{display:block;width:min(80vmin,384px);height:auto;aspect-ratio:1/1}
+.still{display:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.egg-video{display:none}.still{display:block}}
+</style>
+</head>
+<body>
+<main>
+<h1 class="sr-only">Nice try.</h1>
+<video class="egg egg-video" autoplay muted playsinline preload="auto" width="384" height="384" poster="/_zfs/nice-try-still.png" role="img" aria-label="Mini Zero, an animated bearded gamer in a ZFD cap and headset, flipping you off. The caption reads: Nice try.">
+<source src="/_zfs/nice-try.webm" type="video/webm; codecs=vp9">
+</video>
+<img class="egg still" src="/_zfs/nice-try-still.png" width="384" height="384" alt="Mini Zero, an animated bearded gamer in a ZFD cap and headset, flipping you off. The caption reads: Nice try.">
+</main>
+<script>
+(function(){var v=document.querySelector(".egg-video");if(!v)return;
+function swap(){var i=new Image();i.className="egg";i.width=384;i.height=384;i.alt=v.getAttribute("aria-label");i.src="/_zfs/nice-try.gif";v.replaceWith(i);}
+if(!v.canPlayType||!v.canPlayType('video/webm; codecs="vp9"')){swap();return;}
+var s=v.querySelector("source");if(s)s.addEventListener("error",swap);})();
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "env": "production",
+  "database_url": "postgres://zfs_decoy_zfd_user:zfs_decoy_zfd_dbpw_068f6b4a45d7f138e77c4fa650ea829b@db.zfs-decoy.invalid:5432/app",
+  "api_key": "zfs_decoy_zfd_api_7836f836e581a7714c00a7bfcab48def",
+  "jwt_secret": "zfs_decoy_zfd_jwt_ef7f242b126fccb3ed1bb3fc0089fec1",
+  "admin": {
+    "user": "admin",
+    "password": "zfs_decoy_zfd_admin_7d4cdbe9f00b298ad4fa7d4cb5b8b110"
+  }
+}
