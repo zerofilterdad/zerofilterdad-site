@@ -9,6 +9,7 @@
 - [Scheduled posting](https://zerofilterdad.com/automation-guides/scheduled-posting): Plan and schedule a week of creator posts in one sitting, with free platform schedulers and human approval for every post.
 
 ## Work with ZeroFilterDad
+- [Media kit](https://zerofilterdad.com/media-kit): Who ZeroFilterDad is, platforms with public follower counts (as of December 13, 2026), audience, and collaboration options (affiliate or revenue share preferred; flat fees quoted per project).
 - [Consulting](https://zerofilterdad.com/consulting): One-on-one consulting for streaming setup (OBS, audio, overlays, encoding), editing workflows, creator automation and AI assistants, and growing a channel from scratch. Book a 30-minute intro call or a 60-minute consultation. Contact for pricing.
 
 ## Channel
