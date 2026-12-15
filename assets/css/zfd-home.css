@@ -332,3 +332,10 @@ body.about .z-sec-head h2{font-size:26px}
 @media (min-width:1241px){.zh-hero{height:376px}}
 .z-res-links a{color:#e8eff7;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:700px){.zh-hero-intro{order:1;font-size:15px;max-width:none}}
+
+/* Slim homepage footer on phones: rows spaced to 44px and each link gets a 44px-tall tap area
+   (vertical padding on inline links does not move the text). Wrapping and alignment unchanged. */
+@media (max-width: 760px) {
+  .zf-slim { line-height: 44px; }
+  .zf-slim a { padding: 14px 0; }
+}

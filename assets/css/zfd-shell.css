@@ -83,3 +83,12 @@ body.z.legacy::before,body.z.legacy::after{display:none!important}
 .zh-join.z-btn.sm{min-height:42px;width:219px;padding:0;font-size:17.5px;font-weight:500;border-radius:8px}
 body.home .zh .live-badge{display:none}
 body.home .zh .live-badge.is-live{display:inline-flex}
+
+/* Footer links on phones: tap targets at least 44px tall/wide. Colors, type and alignment unchanged. Desktop unchanged. */
+@media (max-width: 760px) {
+  .zf ul { gap: 0; }
+  .zf li a { display: flex; align-items: center; min-height: 44px; min-width: 44px; }
+  .zf .zf-grid p a { padding: 12.5px 0; }
+  .zf-legal { align-items: center; }
+  .zf-legal a { display: inline-block; padding: 13px 2px; margin: -13px -2px; }
+}
