@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zero Stream Manager | ZeroFilterDad</title>
+<meta name="description" content="Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. One local dashboard for OBS, platforms, chat and stream checks.">
+<meta name="theme-color" content="#050608">
+<link rel="canonical" href="https://zerofilterdad.com/zsm">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroFilterDad">
+<meta property="og:title" content="Zero Stream Manager | ZeroFilterDad">
+<meta property="og:description" content="Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. One local dashboard for OBS, platforms, chat and stream checks.">
+<meta property="og:image" content="https://zerofilterdad.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Zerofilterdad">
+<meta property="og:url" content="https://zerofilterdad.com/zsm">
+<meta property="og:locale" content="en_US">
+<meta property="og:image:alt" content="ZeroFilterDad">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:title" content="Zero Stream Manager | ZeroFilterDad">
+<meta name="twitter:description" content="Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. One local dashboard for OBS, platforms, chat and stream checks.">
+<meta name="twitter:image" content="https://zerofilterdad.com/assets/img/og-image.jpg">
+<link rel="preload" href="/assets/fonts/RussoOne-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=5">
+<link rel="stylesheet" href="/assets/css/zfd-shell.css?v=3">
+<link rel="stylesheet" href="/assets/css/zfd-pages.css?v=3">
+<script>document.documentElement.className = document.documentElement.className.replace('no-js','js');</script>
+<script src="/assets/js/zfd-shell.js?v=1" defer></script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/live-status.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Zero Stream Manager",
+  "description": "Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. One local dashboard for OBS, platforms, chat and stream checks.",
+  "url": "https://zerofilterdad.com/zsm",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "ZeroFilterDad",
+    "url": "https://zerofilterdad.com/"
+  },
+  "operatingSystem": "Windows",
+  "applicationCategory": "MultimediaApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": { "@type": "Organization", "name": "Zero Filter Studios LLC" },
+  "inLanguage": "en"
+}
+</script>
+<style>
+.zsm-hero{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.zsm-hero img{border-radius:16px}
+.zsm-features{list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.zsm-features li{margin:0}
+.zsm-features h3{margin:0 0 .4rem;font-size:1.05rem}
+.zsm-features p{margin:0}
+.zsm-shots{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.zsm-shots figure{margin:0}
+.zsm-shots img{width:100%;height:auto;border-radius:12px;border:1px solid rgba(120,170,220,.25)}
+.zsm-shots figcaption{margin-top:.6rem;font-size:.95rem;color:var(--body)}
+.zsm-section{padding-bottom:var(--section,48px)}
+.zsm-links{display:flex;gap:18px;flex-wrap:wrap;padding:0;margin:0;list-style:none}
+</style>
+</head>
+<body class="z legacy">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="zh">
+  <div class="z-wrap zh-row">
+    <a class="zh-brand" href="/" aria-label="ZeroFilterDad home"><picture><source srcset="/assets/img/logo.webp" type="image/webp"><img src="/assets/img/logo-160.png" width="38" height="38" alt="" decoding="async"></picture><span>ZeroFilterDad</span></a>
+    <nav class="zh-nav" id="zh-nav" aria-label="Main"><ul><li><a href="/streaming">Watch</a></li><li><a href="/#community">Community</a></li><li><a href="/#resources">Resources</a></li><li><a href="/merch">Merch</a></li><li><a href="/about">About</a></li><li class="zh-nav-join"><a class="z-btn primary" href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Join the community<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+    <div class="zh-actions">
+      <a class="live-badge is-offline" href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer"><i aria-hidden="true"></i><span class="lb-label">Offline</span><span class="sr-only"> (opens in a new tab)</span></a>
+      <a class="z-btn primary sm zh-join" href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Join the community<span class="sr-only"> (opens in a new tab)</span></a>
+      <button class="zh-toggle" id="zh-toggle" type="button" aria-expanded="false" aria-controls="zh-nav" aria-label="Menu"><svg class="z-icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#i-menu"></use></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page-hero">
+  <p class="eyebrow">By Zero Filter Studios LLC &middot; Private beta</p>
+  <div class="zsm-hero">
+    <img src="/assets/img/zsm/zsm-emblem.webp" width="96" height="96" alt="Zero Stream Manager emblem" decoding="async">
+    <div>
+      <h1 class="chrome">Zero Stream Manager</h1>
+      <p class="lead">A free Windows desktop app for streamers. Zero Stream Manager (ZSM) runs on your own PC and puts your stream controls in one local dashboard.</p>
+    </div>
+  </div>
+</div>
+
+<section class="zsm-section" aria-labelledby="what-h">
+  <div class="wrap legal" style="max-width:80ch">
+    <h2 id="what-h">What Zero Stream Manager is</h2>
+    <p>Zero Stream Manager is a stream dashboard and manager for Windows. It works alongside OBS Studio on the streamer&rsquo;s own computer, so the streamer can run the stream, check each platform and watch chat from one place. It is made by Zero Filter Studios LLC and is free to use. ZSM is currently in private beta.</p>
+    <p>Everything runs locally on your PC. Your logins and settings are kept in an encrypted local credential store on your computer.</p>
+  </div>
+</section>
+
+<section class="zsm-section" aria-labelledby="features-h">
+  <div class="wrap">
+    <div class="legal" style="max-width:80ch;padding-bottom:0"><h2 id="features-h">Features</h2></div>
+    <ul class="zsm-features">
+      <li class="card accent"><h3>One dashboard for multistreaming</h3><p>Multistream from OBS to Twitch, YouTube, Kick, TikTok and X. For TikTok, you paste in the stream key from TikTok LIVE Center yourself.</p></li>
+      <li class="card accent"><h3>Go Live and Emergency End Live</h3><p>Start your stream with Go Live, push titles and categories to your platforms with Update All, and stop everything with Emergency End Live.</p></li>
+      <li class="card accent"><h3>Recording</h3><p>Start and stop recording from the dashboard.</p></li>
+      <li class="card accent"><h3>Studio panel</h3><p>See the OBS preview and manage your sources.</p></li>
+      <li class="card accent"><h3>Title &amp; Game</h3><p>Set the stream title and game for your platforms in one place.</p></li>
+      <li class="card accent"><h3>Platforms, Stream Health and Preflight</h3><p>See each platform&rsquo;s status, watch Stream Health, and run Preflight checks before you go live.</p></li>
+      <li class="card accent"><h3>Combined Chat / Zero Chat</h3><p>A multichat that brings chat from your platforms together in one view.</p></li>
+      <li class="card accent"><h3>Overlays &amp; Goals</h3><p>OBS overlay links for overlays and stream goals.</p></li>
+      <li class="card accent"><h3>Viewer Wishes</h3><p>Collect and show viewer wishes during your stream.</p></li>
+      <li class="card accent"><h3>Starting Soon countdown</h3><p>A countdown screen to show before your stream starts.</p></li>
+      <li class="card accent"><h3>Mic watch</h3><p>Keep an eye on your microphone while you stream.</p></li>
+      <li class="card accent"><h3>Settings Backup</h3><p>Back up and restore your ZSM settings.</p></li>
+      <li class="card accent"><h3>Encrypted local storage</h3><p>Logins and settings are kept in an encrypted credential store on your own PC.</p></li>
+      <li class="card accent"><h3>TikTok profile and video stats</h3><p>A TikTok sign-in feature, in development, that shows your TikTok profile, stats and recent videos on the local dashboard.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="zsm-section" aria-labelledby="shots-h">
+  <div class="wrap">
+    <div class="legal" style="max-width:80ch;padding-bottom:0"><h2 id="shots-h">Screenshots</h2><p>Real captures of the current Zero Stream Manager dashboard, with no accounts connected.</p></div>
+    <div class="zsm-shots" style="margin-top:20px">
+      <figure>
+        <img src="/assets/img/zsm/zsm-platforms.webp" width="1280" height="720" alt="Zero Stream Manager dashboard showing the Platforms panel with Twitch, YouTube, Kick, TikTok and X, plus Stream Health, Preflight and Settings Backup panels" fetchpriority="high" decoding="async">
+        <figcaption>The Platforms panel with Twitch, YouTube, Kick, TikTok and X, next to Stream Health, Preflight and Settings Backup.</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/img/zsm/zsm-settings.webp" width="1280" height="720" alt="Zero Stream Manager dashboard showing Mic Watch, the Update All title and thumbnail controls, and the Starting Soon countdown" loading="lazy" decoding="async">
+        <figcaption>Mic Watch, the Update All controls for titles and thumbnails, and the Starting Soon countdown.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="zsm-section" aria-labelledby="tiktok-h">
+  <div class="wrap">
+    <div class="legal" style="max-width:80ch">
+      <h2 id="tiktok-h">How TikTok sign-in works</h2>
+      <p>TikTok sign-in is a feature in development. This is how it works for the user:</p>
+      <ol>
+        <li>In ZSM, you choose Continue with TikTok.</li>
+        <li>You sign in on TikTok&rsquo;s own login page.</li>
+        <li>You approve read-only access to your basic profile, profile details, profile stats and video list (TikTok permissions user.info.basic, user.info.profile, user.info.stats and video.list).</li>
+        <li>ZSM shows your TikTok details on its local dashboard: your name, avatar, username, verified badge, follower, following, like and video counts, and your recent public videos with their views, likes, comments and shares.</li>
+      </ol>
+      <p>The access is read-only. ZSM never posts, uploads or edits anything on your TikTok account.</p>
+      <p>Your TikTok sign-in tokens are stored encrypted on your own PC. On Windows they are encrypted with Windows DPAPI. Choosing Disconnect in ZSM deletes them. Nothing is sent to Zero Filter Studios servers, and your data is never sold or shared.</p>
+      <p>You can disconnect TikTok at any time in ZSM, or revoke ZSM&rsquo;s access in your TikTok account settings.</p>
+      <p>ZSM is not made, endorsed or sponsored by TikTok.</p>
+    </div>
+  </div>
+</section>
+
+<section class="zsm-section" aria-labelledby="zsm-legal-h">
+  <div class="wrap">
+    <div class="legal" style="max-width:80ch">
+      <h2 id="zsm-legal-h">Legal and contact</h2>
+      <p>Zero Stream Manager is operated by Zero Filter Studios LLC.</p>
+      <ul class="zsm-links">
+        <li><a href="/zsm/terms">Zero Stream Manager Terms of Service</a></li>
+        <li><a href="/zsm/privacy">Zero Stream Manager Privacy Policy</a></li>
+      </ul>
+      <p>Contact: <a href="mailto:hello@zerofilterdad.com">hello@zerofilterdad.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="zf">
+  <div class="z-wrap">
+    <div class="zf-grid">
+      <div>
+        <p class="zf-brand"><img src="/assets/img/logo-160.png" width="34" height="34" alt="" loading="lazy" decoding="async">ZeroFilterDad</p>
+        <p>Good games. Real talk. Zero filter. Live streams, practical know-how and a community that keeps it real.</p>
+        <p><a href="#" data-u="hello" data-d="zerofilterdad.com" data-subject="ZeroFilterDad inquiry" data-show>hello [at] zerofilterdad [dot] com</a></p>
+        <p>Ready-made creator tools live at <a href="https://simplestackco.com/" target="_blank" rel="noopener">Simple Stack Co<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+      <div><h2>Explore</h2><ul><li><a href="/">Home</a></li><li><a href="/streaming">Watch</a></li><li><a href="/beginner-guide">Beginner guide</a></li><li><a href="/automation-guides">Automation guides</a></li><li><a href="/projects">Projects</a></li><li><a href="https://broadcast.zerofilterdad.com/">Zero Filter Broadcast</a></li><li><a href="/consulting">Work with me</a></li><li><a href="/merch">Merch</a></li><li><a href="/about">About</a></li><li><a href="/about#give-back">Give back</a></li></ul></div>
+      <div><h2>Follow</h2><ul><li><a href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer">Twitch<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.youtube.com/@ZeroFilterDad" target="_blank" rel="noopener noreferrer">YouTube<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.tiktok.com/@zerofilterdad" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://x.com/Zerofilterdad" target="_blank" rel="noopener noreferrer">X<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://www.instagram.com/zerofilterdadd/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://kick.com/zerofilterdad" target="_blank" rel="noopener noreferrer">Kick<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://discord.gg/AvTQnnGdca" target="_blank" rel="noopener noreferrer">Discord<span class="sr-only"> (opens in a new tab)</span></a></li></ul></div>
+    </div>
+    <div class="zf-legal"><span>&copy; 2026 ZeroFilterDad</span><span><a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/media-kit">Media Kit</a></span><span>Dad. Driver. Gamer. Zero filter.</span></div>
+  </div>
+</footer>
+</body>
+</html>
