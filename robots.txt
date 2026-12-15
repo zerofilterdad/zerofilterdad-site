@@ -48,4 +48,23 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+# Other search and AI crawlers
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
 Sitemap: https://zerofilterdad.com/sitemap.xml

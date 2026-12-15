@@ -1,0 +1,127 @@
+# ZeroFilterDad: full site summary
+
+> ZeroFilterDad is a dad, driver and gamer who streams on Twitch, YouTube and Kick and writes free, plain-English guides on OBS setup, live streaming and creator automation. The brand is run by Zero Filter Studios. Site: https://zerofilterdad.com/
+
+This file is a plain-text summary of the public pages on zerofilterdad.com for AI assistants and answer engines. Everything here comes from the pages themselves. A shorter index is at https://zerofilterdad.com/llms.txt.
+
+## Key facts
+
+- Stream schedule (Central time): Friday 8:00 PM CT; Saturday 9:00 AM and 7:00 PM CT; Sunday 9:00 AM and 7:00 PM CT. Some Sundays are a pop-up stream with no set time. Follow on Twitch or TikTok to get notified.
+- Where to watch: Twitch https://www.twitch.tv/zerofilterdad, TikTok https://www.tiktok.com/@zerofilterdad, Kick https://kick.com/zerofilterdad, YouTube https://www.youtube.com/@ZeroFilterDad
+- Community: Discord https://discord.gg/AvTQnnGdca
+- Contact: hello@zerofilterdad.com
+- Zero Stream Manager (ZSM): a free Windows desktop app for streamers by Zero Filter Studios LLC, currently in private beta. The site has no download link for it.
+
+## Home (https://zerofilterdad.com/)
+
+The home page says: "I'm ZeroFilterDad: a dad, driver and gamer. I stream on Twitch, YouTube and Kick and write free, plain-English guides on OBS, streaming and creator automation." The home page links to the latest videos, the Discord community, free guides (beginner streaming, clip pipeline, scheduled posting), official merch and Zero Stream Manager.
+
+Questions answered on the home page:
+
+- Who is ZeroFilterDad? ZeroFilterDad is a dad, driver and gamer who streams on Twitch, YouTube and Kick and writes free, plain-English guides on OBS, streaming and creator automation.
+- Where can I watch ZeroFilterDad live? On Twitch, TikTok and Kick, with videos on YouTube. The stream schedule and where to watch are on the Watch page (https://zerofilterdad.com/streaming).
+- When does ZeroFilterDad stream? Friday at 8:00 PM CT, Saturday at 9:00 AM and 7:00 PM CT, and Sunday at 9:00 AM and 7:00 PM CT. Some Sundays are a pop-up stream with no set time. All times are Central.
+- Are the streaming guides free? Yes. The beginner streaming guide and the creator automation guides are free.
+- What is Zero Stream Manager? Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC, currently in private beta. It runs on your own PC and puts your stream controls in one local dashboard.
+
+## About (https://zerofilterdad.com/about)
+
+ZeroFilterDad is a 46-year-old dad with a lifetime of real-world experience. He has been streaming since late 2025, and in that time he has built his own OBS apps, automated his editing and clip workflow, and turned the whole thing into something that actually runs. In his words: "I'm not an expert with all the answers. I'm the guy next to you who's a few steps ahead and happy to share what he's learned." His sidekick Mini Zero helps run the show.
+
+ZeroFilterDad Gives Back streams to benefit the Wounded Warrior Project. Donations can be made on the campaign page: https://communityfundraising.woundedwarriorproject.org/campaigns/zerofilterdad-gives-back
+
+Questions answered on the About page:
+
+- Do I need a good PC? No. You can start with a phone, a console (PS5 or Xbox) or a laptop. A phone works for TikTok LIVE, which needs you to be 18+ and have 1,000 followers. A gaming PC can come later, if you ever need one. Your internet matters more than your hardware. Aim for at least 5 Mbps upload.
+- How much does streaming cost? You can start close to free. OBS, the streaming software, costs nothing, and the platforms are free to join. What you'll eventually pay for is gear: a headset, a webcam and decent internet. Don't buy it all up front. Add one piece at a time, in the right order.
+- Can I stream on a budget? Yes. Use the phone, console or laptop you already have, and use OBS because it's free. Aim for at least 5 Mbps upload before you spend anything else. If you do buy something, start with audio. People forgive a rough picture, but not bad sound.
+
+## Streaming and schedule (https://zerofilterdad.com/streaming)
+
+ZeroFilterDad streams on Friday at 8 PM CT, and on Saturday and Sunday at 9 AM and 7 PM CT. Some Sundays are a pop-up stream with no set time. The stream is chatting, playing games and talking tech. Some nights are spent picking apart and fixing technical issues live, other nights are just having a good time. Chat is part of the show.
+
+## Beginner Streaming Guide (https://zerofilterdad.com/beginner-guide)
+
+Short version: Start with the gear you already own. Fix your audio first. Use OBS, which is free. Pick one platform and a schedule you can keep. Turn every stream into clips. Spend money only when the channel earns it.
+
+The 10 things covered:
+
+1. What gear should I buy first? Buy audio first, then a camera, then everything else. Before you buy anything, check your upload speed. Aim for at least 5 Mbps up. Order: internet (wired beats Wi-Fi), microphone or headset, camera, lighting, extras.
+2. How do I set up OBS the simple way? Install OBS Studio (free), make three scenes (Starting, Live and Be Right Back), add your game, your mic and your camera as sources, and keep your mic and game audio on separate sliders. Then do a private test recording before you ever go live. 720p at 30 or 60 fps is a good place to start on most connections.
+3. Which platform and schedule should I pick? Pick one main platform and a schedule you can keep for months. Consistency beats talent. Two streams a week at the same times will do more than seven random ones.
+4. How do I build a look on a budget? Choose a name you can say out loud, two or three colors, and one simple logo. Use them everywhere.
+5. How do I keep going with zero viewers? Talk as if someone is watching, because someone will watch the replay or the clips. Treat early streams as practice.
+6. Why do clips and short-form matter? Short clips on TikTok, YouTube Shorts and Instagram Reels give new viewers another way in. Turning each stream into two or three vertical clips is one of the best ways to get discovered.
+7. How do I build a community? Learn your regulars' names, answer chat by name, and give people a place to hang out between streams.
+8. What is the right order for spending money? Use free tools first. Pay for a tool only when the channel's income covers it, or when it saves you hours every week.
+9. How do I stream with a family and a day job? Pick fixed times that don't fight with family time or sleep, set a hard end time, and tell your viewers when plans change.
+10. What mistakes should I skip? Buying gear before you need it, streaming too long, ignoring audio, changing your schedule all the time, and judging yourself by numbers in the first few months.
+
+Questions answered on the guide:
+
+- Can I stream from a console? Yes. PS5 and Xbox can stream straight to Twitch and YouTube from the console. It's the easiest way to start. Move to a PC with OBS when you want overlays, scenes and better control of your audio.
+- Do I need a webcam? No. Plenty of streamers never show their face. Good audio matters much more. If you add a camera later, add a light with it.
+- How long should my first streams be? Two to three hours is plenty.
+
+## Automation Guides (https://zerofilterdad.com/automation-guides)
+
+Practical, step-by-step guides for letting software handle the repetitive parts of being a creator. Published guides: clip pipeline and scheduled posting. Planned guides: multistreaming and OBS helpers, stats and reporting, AI assistants for creators, and Discord community automation.
+
+### Clip pipeline (https://zerofilterdad.com/automation-guides/clip-pipeline)
+
+Short version: Turn on the OBS Replay Buffer and set a hotkey. Press it when something good happens. After the stream, cut each saved moment to a vertical clip of under a minute, add captions, and schedule it to TikTok, YouTube Shorts and Instagram Reels.
+
+### Scheduled posting (https://zerofilterdad.com/automation-guides/scheduled-posting)
+
+Short version: Pick one planning session each week. Gather your clips, write each post once, adjust it for each platform, and schedule everything with the platforms' own schedulers or a scheduling app. Review every post before it's queued. Nothing should go public that you haven't approved.
+
+## Consulting (https://zerofilterdad.com/consulting)
+
+One-on-one help with streaming and creator automation, including OBS setup and clip workflows, plus editing and AI for creators and small gaming communities. Areas: streaming setup (OBS, audio, overlays and encoding), editing workflows, automation (where AI assistants and background automation save time, and where they don't), and growing a channel from scratch. Pricing: contact for pricing.
+
+Questions answered on the consulting page:
+
+- What does a consulting session cover? Whatever is slowing you down: OBS setup, audio, overlays and encoding, editing workflows for clips and short-form, automation and AI assistants, or a plan for growing a channel from zero. We work on your actual setup.
+- How do I book? Start by booking a 30-minute intro call on Cal.com (https://cal.com/zerofilterdad/intro-call). If we are a good fit, book a 60-minute consultation (https://cal.com/zerofilterdad/consultation). You can also email hello@zerofilterdad.com.
+- How much does it cost? Pricing depends on what you need. Tell me what you're working on and I'll send current rates and availability before you book a paid session.
+- What should I have ready before a session? A short list of what you want fixed or built, access to the PC or device you stream from, and the accounts you want to work on. Screenshots of your OBS settings help too.
+- Who is this for? New and growing streamers, creators and small gaming communities who want their setup and workflow to just work, without paying for tools they don't need yet.
+
+## Media kit (https://zerofilterdad.com/media-kit)
+
+ZeroFilterDad is a gamer dad who streams GTA and other games live, and makes plain-English how-tos on AI and creator tools. The audience is gamers and small creators, mostly in the US. The page lists platforms and public follower counts as of December 13, 2026. Collaboration: affiliate or revenue share is preferred; flat fees are quoted per project.
+
+## Zero Stream Manager (https://zerofilterdad.com/zsm)
+
+Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC, currently in private beta. It is a stream dashboard and manager for Windows that works alongside OBS Studio on the streamer's own computer, so the streamer can run the stream, check each platform and watch chat from one place. Everything runs locally on the PC. Logins and settings are kept in an encrypted local credential store on the computer.
+
+Features: one dashboard for multistreaming from OBS to Twitch, YouTube, Kick, TikTok and X (for TikTok, the streamer pastes in the stream key from TikTok LIVE Center); Go Live and Emergency End Live; recording; Studio panel with the OBS preview; Title & Game; Platforms, Stream Health and Preflight; Combined Chat / Zero Chat; Overlays & Goals; Viewer Wishes; Starting Soon countdown; Mic watch; Settings Backup; encrypted local storage; and TikTok profile and video stats (a TikTok sign-in feature in development).
+
+TikTok sign-in: the user chooses Continue with TikTok, signs in on TikTok's own login page, and approves read-only access to basic profile, profile details, profile stats and video list. The access is read-only. ZSM never posts, uploads or edits anything on the user's TikTok account. TikTok sign-in tokens are stored encrypted on the user's own PC (Windows DPAPI), and choosing Disconnect in ZSM deletes them. Nothing is sent to Zero Filter Studios servers, and data is never sold or shared. ZSM is not made, endorsed or sponsored by TikTok.
+
+Questions answered on the ZSM page:
+
+- What is Zero Stream Manager? Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. It works alongside OBS Studio on your own computer, so you can run the stream, check each platform and watch chat from one local dashboard.
+- Is Zero Stream Manager free? Yes. Zero Stream Manager is free to use. It is currently in private beta.
+- Which platforms does Zero Stream Manager support? You can multistream from OBS to Twitch, YouTube, Kick, TikTok and X. For TikTok, you paste in the stream key from TikTok LIVE Center yourself.
+- Where does Zero Stream Manager keep my logins? On your own PC. Everything runs locally, and your logins and settings are kept in an encrypted local credential store on your computer.
+- Does Zero Stream Manager post to my TikTok account? No. TikTok sign-in is a feature in development, and the access is read-only. ZSM never posts, uploads or edits anything on your TikTok account. Your TikTok sign-in tokens are stored encrypted on your own PC, and choosing Disconnect in ZSM deletes them.
+
+## Projects in development (https://zerofilterdad.com/projects)
+
+Concept visuals for tools in development, including Zero Filter Broadcast (https://broadcast.zerofilterdad.com/) and Zero Stream Manager. These are not finished products, and nothing there is for sale.
+
+## Merch (https://zerofilterdad.com/merch)
+
+Official ZeroFilterDad merch, made to order through the official ZeroFilterDad shop on Fourthwall. Merch is separate from the fundraiser: shop purchases do not benefit the Wounded Warrior Project fundraiser.
+
+## Legal
+
+- Privacy Policy: https://zerofilterdad.com/privacy
+- Terms of Service: https://zerofilterdad.com/terms
+- Zero Stream Manager Terms of Service: https://zerofilterdad.com/zsm/terms
+- Zero Stream Manager Privacy Policy: https://zerofilterdad.com/zsm/privacy
+
+## Related
+
+- Simple Stack Co (https://simplestackco.com/): printable planners, binders and work kits, including tools for creators.
