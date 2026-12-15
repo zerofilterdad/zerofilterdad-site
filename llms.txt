@@ -2,6 +2,12 @@
 
 > ZeroFilterDad is a dad, driver and gamer who streams on Twitch, YouTube and Kick and writes free, plain-English guides on OBS setup, live streaming and creator automation. The brand is run by Zero Filter Studios. https://zerofilterdad.com/
 
+## Key facts
+- Stream schedule (Central time): Friday 8:00 PM CT; Saturday 9:00 AM and 7:00 PM CT; Sunday 9:00 AM and 7:00 PM CT. Some Sundays are a pop-up stream with no set time.
+- Where to watch: Twitch (https://www.twitch.tv/zerofilterdad), TikTok (https://www.tiktok.com/@zerofilterdad), Kick (https://kick.com/zerofilterdad), YouTube (https://www.youtube.com/@ZeroFilterDad).
+- Zero Stream Manager (ZSM): a free Windows desktop app for streamers by Zero Filter Studios LLC, currently in private beta. It works alongside OBS Studio on the streamer's own PC. This site has no download link for it.
+- Contact: hello@zerofilterdad.com
+
 ## Guides
 - [Beginner Streaming Guide](https://zerofilterdad.com/beginner-guide): 10 things to know before you start streaming: gear order (audio first), a simple OBS setup, picking a platform and schedule, branding on a budget, streaming to an empty room, clips, community, when to spend money, streaming with a family and a day job, and mistakes to skip.
 - [Automation Guides](https://zerofilterdad.com/automation-guides): Hub for creator automation guides.
@@ -29,6 +35,9 @@
 - [Terms of Service](https://zerofilterdad.com/terms)
 - [Zero Stream Manager Terms of Service](https://zerofilterdad.com/zsm/terms): Terms for using Zero Stream Manager, a free desktop app operated by Zero Filter Studios LLC.
 - [Zero Stream Manager Privacy Policy](https://zerofilterdad.com/zsm/privacy): How Zero Stream Manager handles data, including TikTok sign-in data kept on the user's own PC.
+
+## Full text
+- [llms-full.txt](https://zerofilterdad.com/llms-full.txt): Longer plain-text summary of each page, with the questions and answers from the site.
 
 ## Related
 - [Simple Stack Co](https://simplestackco.com/): Printable planners, binders and work kits, including tools for creators.

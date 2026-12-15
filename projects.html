@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Projects in development | ZeroFilterDad</title>
-<meta name="description" content="Concept visuals for tools in development at ZeroFilterDad, including a social scheduler, stream manager, and more.">
+<meta name="description" content="Concept visuals for tools in development at ZeroFilterDad, including Zero Filter Broadcast, Zero Stream Manager and more. Not finished, and nothing is for sale.">
 <meta name="theme-color" content="#050608">
 <link rel="canonical" href="https://zerofilterdad.com/projects">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ZeroFilterDad">
 <meta property="og:title" content="Projects in development | ZeroFilterDad">
-<meta property="og:description" content="Concept visuals for tools in development at ZeroFilterDad, including a social scheduler, stream manager, and more.">
+<meta property="og:description" content="Concept visuals for tools in development at ZeroFilterDad, including Zero Filter Broadcast, Zero Stream Manager and more. Not finished, and nothing is for sale.">
 <meta property="og:image" content="https://zerofilterdad.com/assets/img/og/projects.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Zerofilterdad">
@@ -23,7 +23,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:title" content="Projects in development | ZeroFilterDad">
-<meta name="twitter:description" content="Concept visuals for tools in development at ZeroFilterDad, including a social scheduler, stream manager, and more.">
+<meta name="twitter:description" content="Concept visuals for tools in development at ZeroFilterDad, including Zero Filter Broadcast, Zero Stream Manager and more. Not finished, and nothing is for sale.">
 <meta name="twitter:image" content="https://zerofilterdad.com/assets/img/og/projects.jpg">
 <meta name="twitter:image:alt" content="Projects in development at ZeroFilterDad">
 <link rel="preload" href="/assets/fonts/RussoOne-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -39,16 +39,115 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Projects in development | ZeroFilterDad",
-  "description": "Concept visuals for tools in development at ZeroFilterDad, including a social scheduler, stream manager, and more.",
-  "url": "https://zerofilterdad.com/projects",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "ZeroFilterDad",
-    "url": "https://zerofilterdad.com/"
-  },
-  "inLanguage": "en"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://zerofilterdad.com/#website",
+      "url": "https://zerofilterdad.com/",
+      "name": "ZeroFilterDad",
+      "description": "Streams, practical know-how, and a community with zero filter. Catch ZeroFilterDad live, hop in the Discord, or grab some merch.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://zerofilterdad.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://zerofilterdad.com/#organization",
+      "name": "ZeroFilterDad",
+      "alternateName": [
+        "Zero Filter Dad",
+        "Zero Filter Studios"
+      ],
+      "url": "https://zerofilterdad.com/",
+      "logo": "https://zerofilterdad.com/assets/img/logo.png",
+      "sameAs": [
+        "https://www.twitch.tv/zerofilterdad",
+        "https://www.youtube.com/@ZeroFilterDad",
+        "https://www.tiktok.com/@zerofilterdad",
+        "https://x.com/Zerofilterdad",
+        "https://www.instagram.com/zerofilterdadd/",
+        "https://kick.com/zerofilterdad",
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/",
+        "https://rumble.com/c/c-8002238",
+        "https://bsky.app/profile/zerofilterdad.bsky.social"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://zerofilterdad.com/#person",
+      "name": "ZeroFilterDad",
+      "alternateName": "Zero Filter Dad",
+      "url": "https://zerofilterdad.com/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://zerofilterdad.com/assets/img/zerofilterdad-hero.png",
+        "width": 560,
+        "height": 996
+      },
+      "description": "Dad. Driver. Gamer. Zero filter. Live streams, honest guides, and creator automation.",
+      "sameAs": [
+        "https://www.twitch.tv/zerofilterdad",
+        "https://www.youtube.com/@ZeroFilterDad",
+        "https://www.tiktok.com/@zerofilterdad",
+        "https://x.com/Zerofilterdad",
+        "https://www.instagram.com/zerofilterdadd/",
+        "https://kick.com/zerofilterdad",
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/",
+        "https://rumble.com/c/c-8002238",
+        "https://bsky.app/profile/zerofilterdad.bsky.social"
+      ],
+      "jobTitle": "Streamer and creator automation consultant",
+      "knowsAbout": [
+        "OBS Studio",
+        "Live streaming",
+        "Twitch",
+        "YouTube",
+        "Creator automation",
+        "Short-form video clips",
+        "Discord community building"
+      ],
+      "worksFor": {
+        "@id": "https://zerofilterdad.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "Projects in development | ZeroFilterDad",
+      "description": "Concept visuals for tools in development at ZeroFilterDad, including Zero Filter Broadcast, Zero Stream Manager and more. Not finished, and nothing is for sale.",
+      "url": "https://zerofilterdad.com/projects",
+      "isPartOf": {
+        "@id": "https://zerofilterdad.com/#website"
+      },
+      "inLanguage": "en",
+      "@id": "https://zerofilterdad.com/projects#webpage",
+      "breadcrumb": {
+        "@id": "https://zerofilterdad.com/projects#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://zerofilterdad.com/projects#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://zerofilterdad.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects in development",
+          "item": "https://zerofilterdad.com/projects"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>

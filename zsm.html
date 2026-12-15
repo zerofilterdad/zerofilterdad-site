@@ -37,20 +37,215 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Zero Stream Manager",
-  "description": "Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. One local dashboard for OBS, platforms, chat and stream checks.",
-  "url": "https://zerofilterdad.com/zsm",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "ZeroFilterDad",
-    "url": "https://zerofilterdad.com/"
-  },
-  "operatingSystem": "Windows",
-  "applicationCategory": "MultimediaApplication",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "publisher": { "@type": "Organization", "name": "Zero Filter Studios LLC" },
-  "inLanguage": "en"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://zerofilterdad.com/#website",
+      "url": "https://zerofilterdad.com/",
+      "name": "ZeroFilterDad",
+      "description": "Streams, practical know-how, and a community with zero filter. Catch ZeroFilterDad live, hop in the Discord, or grab some merch.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://zerofilterdad.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://zerofilterdad.com/#organization",
+      "name": "ZeroFilterDad",
+      "alternateName": [
+        "Zero Filter Dad",
+        "Zero Filter Studios"
+      ],
+      "url": "https://zerofilterdad.com/",
+      "logo": "https://zerofilterdad.com/assets/img/logo.png",
+      "sameAs": [
+        "https://www.twitch.tv/zerofilterdad",
+        "https://www.youtube.com/@ZeroFilterDad",
+        "https://www.tiktok.com/@zerofilterdad",
+        "https://x.com/Zerofilterdad",
+        "https://www.instagram.com/zerofilterdadd/",
+        "https://kick.com/zerofilterdad",
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/",
+        "https://rumble.com/c/c-8002238",
+        "https://bsky.app/profile/zerofilterdad.bsky.social"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://zerofilterdad.com/#person",
+      "name": "ZeroFilterDad",
+      "alternateName": "Zero Filter Dad",
+      "url": "https://zerofilterdad.com/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://zerofilterdad.com/assets/img/zerofilterdad-hero.png",
+        "width": 560,
+        "height": 996
+      },
+      "description": "Dad. Driver. Gamer. Zero filter. Live streams, honest guides, and creator automation.",
+      "sameAs": [
+        "https://www.twitch.tv/zerofilterdad",
+        "https://www.youtube.com/@ZeroFilterDad",
+        "https://www.tiktok.com/@zerofilterdad",
+        "https://x.com/Zerofilterdad",
+        "https://www.instagram.com/zerofilterdadd/",
+        "https://kick.com/zerofilterdad",
+        "https://www.facebook.com/zerofilterdad",
+        "https://discord.gg/AvTQnnGdca",
+        "https://zerofilterdad-shop.fourthwall.com/",
+        "https://rumble.com/c/c-8002238",
+        "https://bsky.app/profile/zerofilterdad.bsky.social"
+      ],
+      "jobTitle": "Streamer and creator automation consultant",
+      "knowsAbout": [
+        "OBS Studio",
+        "Live streaming",
+        "Twitch",
+        "YouTube",
+        "Creator automation",
+        "Short-form video clips",
+        "Discord community building"
+      ],
+      "worksFor": {
+        "@id": "https://zerofilterdad.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zerofilterdad.com/zsm#webpage",
+      "url": "https://zerofilterdad.com/zsm",
+      "name": "Zero Stream Manager | ZeroFilterDad",
+      "description": "Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. One local dashboard for OBS, platforms, chat and stream checks.",
+      "isPartOf": {
+        "@id": "https://zerofilterdad.com/#website"
+      },
+      "about": {
+        "@id": "https://zerofilterdad.com/zsm#software"
+      },
+      "mainEntity": {
+        "@id": "https://zerofilterdad.com/zsm#software"
+      },
+      "breadcrumb": {
+        "@id": "https://zerofilterdad.com/zsm#breadcrumb"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://zerofilterdad.com/zsm#software",
+      "name": "Zero Stream Manager",
+      "alternateName": "ZSM",
+      "description": "Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. One local dashboard for OBS, platforms, chat and stream checks.",
+      "url": "https://zerofilterdad.com/zsm",
+      "operatingSystem": "Windows",
+      "applicationCategory": "MultimediaApplication",
+      "image": "https://zerofilterdad.com/assets/img/zsm/zsm-emblem.webp",
+      "screenshot": [
+        "https://zerofilterdad.com/assets/img/zsm/zsm-platforms.webp",
+        "https://zerofilterdad.com/assets/img/zsm/zsm-settings.webp"
+      ],
+      "featureList": [
+        "One dashboard for multistreaming from OBS to Twitch, YouTube, Kick, TikTok and X",
+        "Go Live and Emergency End Live",
+        "Recording",
+        "Studio panel with the OBS preview",
+        "Title and game for your platforms in one place",
+        "Platforms, Stream Health and Preflight checks",
+        "Combined Chat / Zero Chat",
+        "OBS overlay links for overlays and stream goals",
+        "Viewer Wishes",
+        "Starting Soon countdown",
+        "Mic watch",
+        "Settings Backup",
+        "Encrypted local storage"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zero Filter Studios LLC",
+        "url": "https://zerofilterdad.com/"
+      },
+      "isPartOf": {
+        "@id": "https://zerofilterdad.com/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://zerofilterdad.com/zsm#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://zerofilterdad.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Zero Stream Manager",
+          "item": "https://zerofilterdad.com/zsm"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://zerofilterdad.com/zsm#faq",
+      "url": "https://zerofilterdad.com/zsm#faq",
+      "isPartOf": {
+        "@id": "https://zerofilterdad.com/zsm#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Zero Stream Manager?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. It works alongside OBS Studio on your own computer, so you can run the stream, check each platform and watch chat from one local dashboard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Zero Stream Manager free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Zero Stream Manager is free to use. It is currently in private beta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which platforms does Zero Stream Manager support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can multistream from OBS to Twitch, YouTube, Kick, TikTok and X. For TikTok, you paste in the stream key from TikTok LIVE Center yourself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does Zero Stream Manager keep my logins?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On your own PC. Everything runs locally, and your logins and settings are kept in an encrypted local credential store on your computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Zero Stream Manager post to my TikTok account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. TikTok sign-in is a feature in development, and the access is read-only. ZSM never posts, uploads or edits anything on your TikTok account. Your TikTok sign-in tokens are stored encrypted on your own PC, and choosing Disconnect in ZSM deletes them."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 <style>
@@ -160,6 +355,33 @@
   </div>
 </section>
 
+<section class="zsm-section" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Questions</p><h2 id="faq-h" class="chrome">Straight answers</h2></div>
+    <div class="z-faq">
+      <details>
+        <summary>What is Zero Stream Manager?</summary>
+        <div class="ans"><p>Zero Stream Manager (ZSM) is a free Windows desktop app for streamers by Zero Filter Studios LLC. It works alongside OBS Studio on your own computer, so you can run the stream, check each platform and watch chat from one local dashboard.</p></div>
+      </details>
+      <details>
+        <summary>Is Zero Stream Manager free?</summary>
+        <div class="ans"><p>Yes. Zero Stream Manager is free to use. It is currently in private beta.</p></div>
+      </details>
+      <details>
+        <summary>Which platforms does Zero Stream Manager support?</summary>
+        <div class="ans"><p>You can multistream from OBS to Twitch, YouTube, Kick, TikTok and X. For TikTok, you paste in the stream key from TikTok LIVE Center yourself.</p></div>
+      </details>
+      <details>
+        <summary>Where does Zero Stream Manager keep my logins?</summary>
+        <div class="ans"><p>On your own PC. Everything runs locally, and your logins and settings are kept in an encrypted local credential store on your computer.</p></div>
+      </details>
+      <details>
+        <summary>Does Zero Stream Manager post to my TikTok account?</summary>
+        <div class="ans"><p>No. TikTok sign-in is a feature in development, and the access is read-only. ZSM never posts, uploads or edits anything on your TikTok account. Your TikTok sign-in tokens are stored encrypted on your own PC, and choosing Disconnect in ZSM deletes them.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
 <section class="zsm-section" aria-labelledby="zsm-legal-h">
   <div class="wrap">
     <div class="legal" style="max-width:80ch">
