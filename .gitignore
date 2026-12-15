@@ -6,3 +6,6 @@ __pycache__/
 test*.py
 test*.out
 .DS_Store
+
+# ZSM signed update zips are committed on purpose (see docs/zsm-updates-hosting.md).
+!zsm/updates/files/*.zip
