@@ -39,7 +39,7 @@ No redirect rule touches these paths. Use the apex `zerofilterdad.com` in manife
 
 ## Size limit
 
-Cloudflare Pages serves files up to **25 MiB** each. Current ZSM update zips are far smaller (the staged update zip checked on Dec 15 2026 was about 115 KB), so committing to the repo is the simplest free option.
+Cloudflare Pages serves files up to **25 MiB** each. Current ZSM update zips are far smaller (the staged update zip on the box is about 115 KB), so committing to the repo is the simplest free option.
 
 If an update zip ever goes over 25 MiB, the fallback is Cloudflare R2 (free tier: 10 GB storage, no egress fees): a bucket with a public custom domain, or a small Worker route on `zerofilterdad.com/zsm/updates/files/*` that reads from the bucket. Dev would then upload with an R2 command (for example `wrangler r2 object put`) instead of a commit, while the manifest could stay in the repo. That needs a new bucket or route and is not set up; it needs Brook's OK first. The existing `zsm-beta-downloads` bucket sits behind the Access-protected `beta.zerofilterdad.com`, so it cannot be used for this.
 
