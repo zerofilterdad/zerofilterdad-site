@@ -22,10 +22,13 @@
 ## Software
 - [Zero Filter Broadcast](https://broadcast.zerofilterdad.com/): In development. Not available to download yet. A Windows app for creators. Write a post once, check how it looks on each channel, approve it, and it goes out on time. Nothing is posted until you approve it.
 - [Projects in development](https://zerofilterdad.com/projects): Concept visuals for tools in development. Not finished products, and nothing there is for sale.
+- [Zero Stream Manager](https://zerofilterdad.com/zsm): A free Windows desktop app for streamers by Zero Filter Studios LLC, currently in private beta. One local dashboard for OBS, platforms, chat and stream checks.
 
 ## Legal
 - [Privacy Policy](https://zerofilterdad.com/privacy)
 - [Terms of Service](https://zerofilterdad.com/terms)
+- [Zero Stream Manager Terms of Service](https://zerofilterdad.com/zsm/terms): Terms for using Zero Stream Manager, a free desktop app operated by Zero Filter Studios LLC.
+- [Zero Stream Manager Privacy Policy](https://zerofilterdad.com/zsm/privacy): How Zero Stream Manager handles data, including TikTok sign-in data kept on the user's own PC.
 
 ## Related
 - [Simple Stack Co](https://simplestackco.com/): Printable planners, binders and work kits, including tools for creators.
