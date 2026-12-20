@@ -1,10 +1,10 @@
 {
   "channel": "beta",
-  "version": "1.0.0-beta.2",
-  "commit": "5b8010c2cc2cf14b56ffb79e0baf252d8fd867fa",
-  "notes": "Beta 2: goal bars on/off from the OBS dock\nFirst-run setup, Retry names and X Studio fixes\nBuilt-in TikTok LIVE chat and free X live chat",
-  "pubDate": "2026-12-18T15:23:06.867Z",
-  "zip": "https://zerofilterdad.com/zsm/updates/files/ZeroStreamManager-1.0.0-beta.2.zip",
-  "sha256": "1996b87022512813862bf93d7ffa617bba142b392dd4b4a47355e2011373b103",
-  "signature": "NPVsjYTJYSfxV0y/4kkLPVg0WERBZEIgxsBNi7nwWm+sIGbfW9VuYDcQsnRLAWtFvG/Z6KvEdvURG5GcCFt6CA=="
+  "version": "1.0.0-beta.3",
+  "commit": "90095a070776c39ecbb5b713d7c18c0136f4adfe",
+  "notes": "TikTok LIVE in the stream recap, BetterTok Live dock, BetterTok feature pack (optional I use BetterTok switch, top gifter leaderboard, like/follow goal bars, thank-you list and on-stream card), Combined Chat fixes for YouTube and Kick, hide TikTok sign-in for testers with optional stream URL and key, separate TikTok chat and gift switches",
+  "pubDate": "2026-12-20T18:29:46.166Z",
+  "zip": "https://zerofilterdad.com/zsm/updates/files/ZeroStreamManager-1.0.0-beta.3.zip",
+  "sha256": "d94552aa283300d9bcc118fb084597362697751dad891a746150ffd8da595f0e",
+  "signature": "zQWrz7H5BmM7bpjqvZLZZXUeY38sH0YSxBe3aHECPb1TrjdzReAXbWc0pKvui8NzEPPuzLzNX8jZCdT7l5EUAg=="
 }
