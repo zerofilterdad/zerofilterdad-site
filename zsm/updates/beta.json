@@ -1,10 +1,10 @@
 {
   "channel": "beta",
-  "version": "1.0.0-beta.3",
-  "commit": "90095a070776c39ecbb5b713d7c18c0136f4adfe",
-  "notes": "TikTok LIVE in the stream recap, BetterTok Live dock, BetterTok feature pack (optional I use BetterTok switch, top gifter leaderboard, like/follow goal bars, thank-you list and on-stream card), Combined Chat fixes for YouTube and Kick, hide TikTok sign-in for testers with optional stream URL and key, separate TikTok chat and gift switches",
-  "pubDate": "2026-12-20T18:29:46.166Z",
-  "zip": "https://zerofilterdad.com/zsm/updates/files/ZeroStreamManager-1.0.0-beta.3.zip",
-  "sha256": "d94552aa283300d9bcc118fb084597362697751dad891a746150ffd8da595f0e",
-  "signature": "zQWrz7H5BmM7bpjqvZLZZXUeY38sH0YSxBe3aHECPb1TrjdzReAXbWc0pKvui8NzEPPuzLzNX8jZCdT7l5EUAg=="
+  "version": "1.0.0-beta.4",
+  "commit": "7e165e6fc56e7b766932458b00b1f5e562b0be73",
+  "notes": "TikTok chat stays readable in a narrow window, and ZSM keeps reconnecting to BetterTok or TikFinity when it starts late or drops.\nGo Live now starts YouTube with the other platforms, and Settings has optional OBS host, port, and password fields for when ZSM cannot find OBS by itself.",
+  "pubDate": "2026-12-24T17:57:23.813Z",
+  "zip": "https://zerofilterdad.com/zsm/updates/files/ZeroStreamManager-1.0.0-beta.4.zip",
+  "sha256": "31f5380cc070f086057c35d5a4fba34a87498256bb3e9b3646a97f991794c1b0",
+  "signature": "7jSkN981642dejaW+qbzyzPGAQqtJdIfa2eB9daLAQYZZn5h+OC2U8x0YAYGziudsjf2aDB9xZfVqiFPz1PBDg=="
 }
