@@ -1,0 +1,56 @@
+/* Cookie banner styling to match the ZeroFilterDad dark theme. Loaded after cookieconsent-3.3.1.css. */
+#cc-main {
+  --cc-font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --cc-bg: #0e1726;
+  --cc-primary-color: #edf3fa;
+  --cc-secondary-color: #a7b6c7;
+  --cc-btn-primary-bg: #19afff;
+  --cc-btn-primary-color: #04121f;
+  --cc-btn-primary-border-color: #19afff;
+  --cc-btn-primary-hover-bg: #45c4ff;
+  --cc-btn-primary-hover-color: #04121f;
+  --cc-btn-primary-hover-border-color: #45c4ff;
+  --cc-btn-secondary-bg: #111c2e;
+  --cc-btn-secondary-color: #edf3fa;
+  --cc-btn-secondary-border-color: rgba(25, 175, 255, .55);
+  --cc-btn-secondary-hover-bg: #16243a;
+  --cc-btn-secondary-hover-color: #fff;
+  --cc-btn-secondary-hover-border-color: #19afff;
+  --cc-separator-border-color: rgba(25, 175, 255, .20);
+  --cc-toggle-on-bg: #19afff;
+  --cc-toggle-off-bg: #3a4a60;
+  --cc-toggle-readonly-bg: #1d3b55;
+  --cc-cookie-category-block-bg: #111c2e;
+  --cc-cookie-category-block-border: rgba(25, 175, 255, .20);
+  --cc-cookie-category-block-hover-bg: #16243a;
+  --cc-cookie-category-block-hover-border: rgba(25, 175, 255, .55);
+  --cc-footer-bg: #0a1220;
+  --cc-footer-color: #a7b6c7;
+  --cc-footer-border-color: rgba(25, 175, 255, .20);
+  --cc-modal-border-radius: 12px;
+  --cc-link-color: #45c4ff;
+  --cc-z-index: 2147483000;
+}
+#cc-main .cm, #cc-main .pm { border: 1px solid rgba(25, 175, 255, .35); box-shadow: 0 10px 30px rgba(0, 0, 0, .55); }
+#cc-main .cm__btn, #cc-main .pm__btn { font-weight: 600; min-height: 44px; }
+/* Accept all and Reject all look the same, so neither is nudged. */
+#cc-main .cm__btn[data-role="necessary"] { background: var(--cc-btn-primary-bg); color: var(--cc-btn-primary-color); border-color: var(--cc-btn-primary-border-color); }
+#cc-main .cm__btn[data-role="necessary"]:hover { background: var(--cc-btn-primary-hover-bg); border-color: var(--cc-btn-primary-hover-border-color); }
+#cc-main .cm__btn[data-role="show"], #cc-main .pm__btn[data-role="show"] { background: transparent; color: #edf3fa; border-color: rgba(25, 175, 255, .55); }
+#cc-main .cm__footer a { color: #a7b6c7; }
+.zfd-gpc-note { margin-top: .6em; font-weight: 600; color: #edf3fa; }
+
+/* Placeholder shown where an embed waits for marketing consent. */
+.consent-embed-note { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; width: 100%; height: 100%; min-height: 160px; padding: 16px; box-sizing: border-box; text-align: center; background: #0a1220; color: #edf3fa; border: 1px dashed rgba(25, 175, 255, .45); border-radius: 10px; font: 500 15px/1.45 "Inter", system-ui, sans-serif; }
+.consent-embed-note p { margin: 0; max-width: 34ch; }
+.consent-embed-note .consent-embed-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.consent-embed-note button, .consent-embed-note a { font: inherit; font-weight: 600; padding: 9px 14px; border-radius: 8px; border: 1px solid #19afff; background: #19afff; color: #04121f; cursor: pointer; text-decoration: none; }
+.consent-embed-note a { background: transparent; color: #edf3fa; }
+
+.draft-banner { margin: 0 0 18px; padding: 12px 14px; border: 1px solid #f5b942; border-radius: 10px; background: rgba(245, 185, 66, .10); color: #edf3fa; font-weight: 600; }
+.cookie-table-wrap { overflow-x: auto; margin: 12px 0 20px; }
+table.cookie-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+table.cookie-table th, table.cookie-table td { border: 1px solid rgba(25, 175, 255, .25); padding: 8px 10px; text-align: left; vertical-align: top; }
+table.cookie-table th { background: #111c2e; }
+.optout-status { font-weight: 600; }
+button.linklike { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }

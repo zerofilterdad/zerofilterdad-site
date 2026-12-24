@@ -15,6 +15,10 @@
   var started = false;
   function startCal() {
     if (started) { return; }
+    /* Consent: the Cal.com embed loads only if marketing and embedded content is
+       allowed. Otherwise the button stays a normal link to the cal.com booking page. */
+    var consent = window.zfdConsent;
+    if (!consent || !consent.allowed('marketing')) { return; }
     started = true;
     /* Official Cal.com embed stub. Cal() calls queue until embed.js arrives. */
     (function (C, A, L) {
@@ -73,6 +77,8 @@
       a.addEventListener(ev, startCal, { once: true, passive: true });
     });
   });
+
+  if (window.zfdConsent) { window.zfdConsent.onChange(startCal); }
 
   links.forEach(function (a) {
     a.addEventListener('click', function (e) {
