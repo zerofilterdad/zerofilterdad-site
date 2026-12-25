@@ -9,3 +9,4 @@ test*.out
 
 # ZSM signed update zips are committed on purpose (see docs/zsm-updates-hosting.md).
 !zsm/updates/files/*.zip
+.wrangler/

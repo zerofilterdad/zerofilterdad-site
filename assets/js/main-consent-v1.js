@@ -92,6 +92,20 @@
   var btn = document.getElementById('load-player');
   if (btn) {
     btn.addEventListener('click', function () {
+      /* Consent: the Twitch player loads only if marketing and embedded content is allowed. */
+      var consent = window.zfdConsent;
+      if (!consent || !consent.allowed('marketing')) {
+        var note = btn.parentNode.querySelector('.consent-embed-note');
+        if (!note) {
+          note = document.createElement('div');
+          note.className = 'consent-embed-note';
+          note.innerHTML = '<p>The Twitch player can set cookies. Allow marketing and embedded content in Cookie settings to load it here, or watch on Twitch.</p>' +
+            '<div class="consent-embed-actions"><button type="button" data-cookie-settings>Cookie settings</button>' +
+            '<a href="https://www.twitch.tv/zerofilterdad" target="_blank" rel="noopener noreferrer">Watch on Twitch</a></div>';
+          btn.parentNode.insertBefore(note, btn);
+        }
+        return;
+      }
       var box = btn.parentNode;
       var f = document.createElement('iframe');
       var channel = box.getAttribute('data-channel') || 'zerofilterdad';
