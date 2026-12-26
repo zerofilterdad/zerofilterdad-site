@@ -1,10 +1,10 @@
 {
   "channel": "beta",
-  "version": "1.0.0-beta.4",
-  "commit": "7e165e6fc56e7b766932458b00b1f5e562b0be73",
-  "notes": "TikTok chat stays readable in a narrow window, and ZSM keeps reconnecting to BetterTok or TikFinity when it starts late or drops.\nGo Live now starts YouTube with the other platforms, and Settings has optional OBS host, port, and password fields for when ZSM cannot find OBS by itself.",
-  "pubDate": "2026-12-24T17:57:23.813Z",
-  "zip": "https://zerofilterdad.com/zsm/updates/files/ZeroStreamManager-1.0.0-beta.4.zip",
-  "sha256": "31f5380cc070f086057c35d5a4fba34a87498256bb3e9b3646a97f991794c1b0",
-  "signature": "7jSkN981642dejaW+qbzyzPGAQqtJdIfa2eB9daLAQYZZn5h+OC2U8x0YAYGziudsjf2aDB9xZfVqiFPz1PBDg=="
+  "version": "1.0.0-beta.5",
+  "commit": "fbee23f73d1a2027c6e92e78b513e821e987d954",
+  "notes": "Go Live opens the TikTok stream key panel again, with both the Go Live and Go Live without TikTok buttons, and remembers the TikTok server URL.\nEasier setup: the setup program and copied-folder zip include Node, TikTok chat can find BetterTok or TikFinity from your username, and there is a Setup guide with pictures.\nUpdates on Windows now wait until ZSM has closed, and a page left open during a restart reloads by itself instead of showing an error.",
+  "pubDate": "2026-12-26T19:05:39.732Z",
+  "zip": "https://zerofilterdad.com/zsm/updates/files/ZeroStreamManager-1.0.0-beta.5.zip",
+  "sha256": "4ae49b0a2777c232156a09f9f57550608fb321f95df93c7cc650db45f0ab8871",
+  "signature": "aRswhQ6nnbyUl8OZdQ2/DFS0QeM7NfB8qy5QMoSLyvg5DRx6k3IKYt7POIiTmDgxyMD8q+TvSOr0u7qsrEoABg=="
 }
