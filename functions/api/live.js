@@ -24,7 +24,8 @@ async function twitchIsLive() {
   });
   if (!res.ok) return false;
   const text = (await res.text()).trim().toLowerCase();
-  return text.length > 0 && text.indexOf("is offline") === -1;
+  // decapi returns only a duration while live, for example "1 hour, 37 minutes, 32 seconds".
+  return /^\d+ (?:weeks?|days?|hours?|minutes?|seconds?)(?:, \d+ (?:weeks?|days?|hours?|minutes?|seconds?))*$/.test(text);
 }
 
 function scriptJson(html, id) {

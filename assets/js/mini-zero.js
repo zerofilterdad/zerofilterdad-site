@@ -278,8 +278,8 @@
       var ua = navigator.userAgent;
       var webkit = /iP(hone|ad|od)/.test(ua) || (/^((?!chrome|android|crios|fxios|edg).)*safari/i.test(ua));
       var canWebm = vid && vid.canPlayType && vid.canPlayType('video/webm; codecs="vp9"');
-      if (webkit || !canWebm) { var im = new Image(); im.onload = function () { still.src = im.src; }; im.src = '/assets/img/mini-zero-loop.webp'; return; }
-      vid.src = '/assets/img/mini-zero-loop.webm';
+      if (webkit || !canWebm) { var im = new Image(); im.onload = function () { still.src = im.src; }; im.src = '/assets/img/mini-zero-loop.webp?v=f812ac73ec'; return; }
+      vid.src = '/assets/img/mini-zero-loop.webm?v=6b0555f191';
       vid.addEventListener('playing', function () { char.classList.add('has-vid'); vid.hidden = false; }, { once: true });
       var p = vid.play(); if (p && p.catch) { p.catch(function () {}); }
     }
