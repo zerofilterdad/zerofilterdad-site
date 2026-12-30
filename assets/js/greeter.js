@@ -257,10 +257,10 @@
       if (webkit || !canWebm) {                                  // Safari: animated WebP (HEVC-alpha MOV can't be made on this box)
         var im = new Image();
         im.onload = function () { still.src = im.src; };
-        im.src = 'assets/img/mini-zero-loop.webp';
+        im.src = 'assets/img/mini-zero-loop.webp?v=f812ac73ec';
         return;
       }
-      vid.src = 'assets/img/mini-zero-loop.webm';
+      vid.src = 'assets/img/mini-zero-loop.webm?v=6b0555f191';
       vid.addEventListener('playing', function () { char.classList.add('has-vid'); vid.hidden = false; }, { once: true });
       var p = vid.play(); if (p && p.catch) { p.catch(function () {}); }
       if ('IntersectionObserver' in window) {

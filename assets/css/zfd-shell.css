@@ -1,6 +1,6 @@
 /* ZeroFilterDad 2026 redesign: shared shell (tokens, header, footer, buttons).
    Loaded on every page. On older pages it sits on top of style.css. */
-@font-face{font-family:"Inter";font-style:normal;font-weight:400 800;font-display:swap;src:url("../fonts/Inter-var-latin.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 800;font-display:swap;src:url("../fonts/Inter-var-latin.woff2?v=3100e775e8") format("woff2")}
 :root{
   --z-bg:#070b12;--z-bg2:#0a1220;--z-surface:#0e1726;--z-surface2:#111c2e;
   --z-line:rgba(25,175,255,.20);--z-line-strong:rgba(25,175,255,.55);
@@ -64,7 +64,7 @@ body.z :focus-visible{outline:3px solid #8fdcff;outline-offset:3px;border-radius
 
 /* Footer */
 .zf{position:relative;margin-top:64px;padding:120px 0 34px;background:linear-gradient(180deg,transparent,rgba(10,18,32,.9) 40%,#05080e);color:var(--z-muted);font-size:15px;overflow:hidden}
-.zf::before{content:"";position:absolute;inset:0 0 auto 0;height:140px;background:url("../img/mountains.svg") center top/cover no-repeat;opacity:.9;pointer-events:none}
+.zf::before{content:"";position:absolute;inset:0 0 auto 0;height:140px;background:url("../img/mountains.svg?v=70ade423c2") center top/cover no-repeat;opacity:.9;pointer-events:none}
 .zf-grid{position:relative;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
 .zf h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--z-text);margin:0 0 12px}
 .zf ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}

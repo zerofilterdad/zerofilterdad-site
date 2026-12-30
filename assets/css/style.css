@@ -10,12 +10,12 @@
 
 @font-face {
   font-family: "Russo One"; font-style: normal; font-weight: 400; font-display: swap;
-  src: url("../fonts/RussoOne-400.woff2") format("woff2");
+  src: url("../fonts/RussoOne-400.woff2?v=8a6b754cd3") format("woff2");
 }
 /* Inter variable font, latin subset, self-hosted (SIL OFL) */
 @font-face {
   font-family: "Inter"; font-style: normal; font-weight: 400 800; font-display: swap;
-  src: url("../fonts/Inter-var-latin.woff2") format("woff2");
+  src: url("../fonts/Inter-var-latin.woff2?v=3100e775e8") format("woff2");
 }
 
 :root {
