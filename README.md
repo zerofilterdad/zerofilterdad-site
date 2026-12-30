@@ -3,6 +3,8 @@
 Plain HTML + CSS + vanilla JS. **No build step, no dependencies.** Ready for Cloudflare Pages (free).
 Nothing in this folder has been deployed, and no DNS has been changed.
 
+After changing a file in `assets/`, run `node scripts/version-assets.mjs` so visitors get the new file. Run tests with `node --test tests/*.test.mjs`.
+
 ## Look
 Dark gunmetal brushed-metal background (pure CSS) with a soft blue glow. All colors live in `:root` at the top of `assets/css/style.css`.
 
