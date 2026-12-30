@@ -45,3 +45,42 @@ test("site pages and assets continue as before", async () => {
     assert.equal(c.calls.next, 1, p);
   }
 });
+
+const repoOnly = [
+  "/README.md", "/CLAUDE.md", "/AGENTS.md", "/.gitignore", "/docs/zsm-updates-hosting.md",
+  "/docs/new-notes.md", "/NOTES.md", "/assets/notes.md", "/docs/LICENSE.md",
+  "/audit/SECURITY.md", "/audit", "/functions/api/live.js", "/functions/_middleware.js",
+  "/package.json", "/package-lock.json", "/yarn.lock", "/wrangler.toml", "/wrangler.json",
+  "/tsconfig.json", "/vite.config.js", "/_headers", "/_redirects",
+];
+
+test("repository-only files get the not-found page, including encoded addresses", async () => {
+  for (const p of repoOnly) {
+    const variants = [
+      p,
+      p.replace(/\.([^.\/]+)$/, "%2E$1"),
+      "/" + p.slice(1).replace(/\//g, "%2F"),
+      "/" + "%" + p.charCodeAt(1).toString(16).padStart(2, "0") + p.slice(2),
+      "/" + p,
+      p.toUpperCase(),
+    ];
+    for (const v of variants) {
+      const c = context(v);
+      const res = await onRequest(c);
+      assert.equal(res.status, 404, v);
+      assert.equal(c.calls.next, 0, v);
+      assert.match(await res.text(), /Page not found/, v);
+    }
+  }
+});
+
+test("license, public pages and update files remain available", async () => {
+  for (const p of ["/LICENSE.md", "/LICENSE%2Emd", "/index.html", "/404.html", "/.well-known/security.txt",
+    "/zsm/version.json", "/zsm/updates/beta.json", "/zsm/updates/files/update.zip", "/llms.txt",
+    "/sitemap.xml", "/assets/js/live-status.js", "/assets/vendor/cookieconsent-LICENSE.txt", "/.env", "/.git/config"]) {
+    const c = context(p);
+    const res = await onRequest(c);
+    assert.equal(res.status, 200, p);
+    assert.equal(c.calls.next, 1, p);
+  }
+});
