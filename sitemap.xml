@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zerofilterdad.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://zerofilterdad.com/about</loc>
@@ -71,5 +71,25 @@
   <url>
     <loc>https://zerofilterdad.com/zsm/privacy</loc>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://zerofilterdad.com/tools/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://zerofilterdad.com/tools/text-counter/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://zerofilterdad.com/tools/safe-zone-checker/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://zerofilterdad.com/tools/obs-settings/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://zerofilterdad.com/tools/time-zone-converter/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
 </urlset>

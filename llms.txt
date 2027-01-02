@@ -14,6 +14,13 @@
 - [Clip pipeline](https://zerofilterdad.com/automation-guides/clip-pipeline): Turn every stream into short-form clips with the OBS Replay Buffer, vertical edits, captions and scheduled posting.
 - [Scheduled posting](https://zerofilterdad.com/automation-guides/scheduled-posting): Plan and schedule a week of creator posts in one sitting, with free platform schedulers and human approval for every post.
 
+## Free creator tools
+- [Free creator tools](https://zerofilterdad.com/tools/): Free tools that run in the browser without uploading what you enter.
+- [Title and hashtag counter](https://zerofilterdad.com/tools/text-counter/): Format stream titles, captions and hashtags, and check character limits for YouTube, X and TikTok.
+- [Thumbnail and safe-zone checker](https://zerofilterdad.com/tools/safe-zone-checker/): Open an image on your device and see where YouTube, YouTube Shorts and TikTok may cover text or crop the picture.
+- [OBS bitrate and resolution recommender](https://zerofilterdad.com/tools/obs-settings/): Enter your upload speed to get OBS resolution, frame rate and bitrate settings for Twitch and YouTube.
+- [Stream time-zone converter](https://zerofilterdad.com/tools/time-zone-converter/): Convert a stream start time to other time zones, with daylight saving changes taken into account.
+
 ## Work with ZeroFilterDad
 - [Media kit](https://zerofilterdad.com/media-kit): Who ZeroFilterDad is, platforms with public follower counts (as of December 13, 2026), audience, and collaboration options (affiliate or revenue share preferred; flat fees quoted per project).
 - [Consulting](https://zerofilterdad.com/consulting): One-on-one consulting for streaming setup (OBS, audio, overlays, encoding), editing workflows, creator automation and AI assistants, and growing a channel from scratch. Book a 30-minute intro call or a 60-minute consultation. Contact for pricing.
