@@ -14,7 +14,7 @@ This file is a plain-text summary of the public pages on zerofilterdad.com for A
 
 ## Home (https://zerofilterdad.com/)
 
-The home page says: "I'm ZeroFilterDad: a dad, driver and gamer. I stream on Twitch, YouTube and Kick and write free, plain-English guides on OBS, streaming and creator automation." The home page links to the latest videos, the Discord community, free guides (beginner streaming, clip pipeline, scheduled posting), official merch and Zero Stream Manager.
+The home page says: "I'm ZeroFilterDad: a dad, driver and gamer. I stream on Twitch, YouTube and Kick and write free, plain-English guides on OBS, streaming and creator automation." The home page links to the latest videos, the Discord community, free guides (beginner streaming, clip pipeline, scheduled posting), official merch and Zero Stream Manager. The Gear & tools I use section lists creator tools ZeroFilterDad uses: ElevenLabs (AI voice tools for creators), vidIQ (YouTube growth tool), Google Workspace (Gmail, Drive, Docs and the rest of Google's work apps) and Dubby Energy (energy drinks; use code ZEROFILTERDAD for a discount). These are affiliate links.
 
 Questions answered on the home page:
 
@@ -39,6 +39,13 @@ Questions answered on the About page:
 ## Streaming and schedule (https://zerofilterdad.com/streaming)
 
 ZeroFilterDad streams on Friday at 8 PM CT, and on Saturday and Sunday at 9 AM and 7 PM CT. Some Sundays are a pop-up stream with no set time. The stream is chatting, playing games and talking tech. Some nights are spent picking apart and fixing technical issues live, other nights are just having a good time. Chat is part of the show.
+
+Questions answered on the Watch page:
+
+- When does ZeroFilterDad stream? Friday at 8 PM CT, and Saturday and Sunday at 9 AM and 7 PM CT. All times are Central. On kid weekends, Sunday is a pop-up stream whenever I can, with no set time.
+- Where can I watch ZeroFilterDad live? Live on Twitch and TikTok. Follow on Twitch or TikTok to get notified.
+- What happens on the stream? Chatting, playing games, and talking tech. Some nights we're picking apart and fixing technical issues live, other nights we're just having a good time. Either way, chat's part of the show.
+- Where can I watch clips from the stream? A few of the most-watched clips are on this page under Top clips. More clips are on YouTube and TikTok.
 
 ## Beginner Streaming Guide (https://zerofilterdad.com/beginner-guide)
 
@@ -121,6 +128,8 @@ Official ZeroFilterDad merch, made to order through the official ZeroFilterDad s
 - Terms of Service: https://zerofilterdad.com/terms
 - Zero Stream Manager Terms of Service: https://zerofilterdad.com/zsm/terms
 - Zero Stream Manager Privacy Policy: https://zerofilterdad.com/zsm/privacy
+- Cookie Policy: https://zerofilterdad.com/cookies (the cookies and browser storage zerofilterdad.com uses, and how to change your choices)
+- Do Not Sell or Share My Personal Information: https://zerofilterdad.com/do-not-sell (how to turn off optional analytics and embedded content, and how Global Privacy Control is honored)
 
 ## Related
 
