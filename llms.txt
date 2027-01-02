@@ -26,9 +26,9 @@
 - [Consulting](https://zerofilterdad.com/consulting): One-on-one consulting for streaming setup (OBS, audio, overlays, encoding), editing workflows, creator automation and AI assistants, and growing a channel from scratch. Book a 30-minute intro call or a 60-minute consultation. Contact for pricing.
 
 ## Channel
-- [Home](https://zerofilterdad.com/): Latest videos, community and where to start.
+- [Home](https://zerofilterdad.com/): Latest videos, community and where to start. The Gear & tools I use section lists creator tools ZeroFilterDad uses (ElevenLabs, vidIQ, Google Workspace and Dubby Energy); these are affiliate links.
 - [About](https://zerofilterdad.com/about): Who ZeroFilterDad is, the stream schedule, Wounded Warrior Project fundraising and straight answers about starting to stream.
-- [Stream schedule](https://zerofilterdad.com/streaming): Stream schedule in Central time and where to watch on Twitch, TikTok, Kick and more.
+- [Stream schedule](https://zerofilterdad.com/streaming): Stream schedule in Central time and where to watch on Twitch, TikTok, Kick and more, plus answers to common stream questions.
 - [Merch](https://zerofilterdad.com/merch): Official ZeroFilterDad merch, made to order on Fourthwall.
 - [Discord](https://discord.gg/AvTQnnGdca): The ZeroFilterDad community.
 
@@ -42,6 +42,8 @@
 - [Terms of Service](https://zerofilterdad.com/terms)
 - [Zero Stream Manager Terms of Service](https://zerofilterdad.com/zsm/terms): Terms for using Zero Stream Manager, a free desktop app operated by Zero Filter Studios LLC.
 - [Zero Stream Manager Privacy Policy](https://zerofilterdad.com/zsm/privacy): How Zero Stream Manager handles data, including TikTok sign-in data kept on the user's own PC.
+- [Cookie Policy](https://zerofilterdad.com/cookies): The cookies and browser storage zerofilterdad.com uses, and how to change your choices.
+- [Do Not Sell or Share My Personal Information](https://zerofilterdad.com/do-not-sell): How to turn off optional analytics and embedded content, and how Global Privacy Control is honored.
 
 ## Full text
 - [llms-full.txt](https://zerofilterdad.com/llms-full.txt): Longer plain-text summary of each page, with the questions and answers from the site.
